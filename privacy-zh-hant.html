@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>隱私政策 · 響約 Peal</title>
+<meta name="description" content="響約（Peal）隱私政策：純本機儲存，不上傳、不收集、無帳號、無廣告、無統計。">
+<style>
+  :root{
+    --bg:#F7F7FB;
+    --card:#FFFFFF;
+    --ink:#1C1C1E;
+    --ink-soft:#4E4E55;
+    --muted:#8A8A93;
+    --accent:#5E6AD2;
+    --accent-soft:#ECEEFC;
+    --line:#E6E6EE;
+  }
+  *{box-sizing:border-box;}
+  html{-webkit-text-size-adjust:100%;}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    font-size:16px;
+    line-height:1.85;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{
+    max-width:760px;
+    margin:0 auto;
+    padding:0 22px 72px;
+  }
+  header{
+    position:relative;
+    padding:56px 0 26px;
+    overflow:hidden;
+  }
+  header::before,
+  header::after{
+    content:"";
+    position:absolute;
+    border-radius:50%;
+    pointer-events:none;
+  }
+  header::before{
+    width:300px;height:300px;
+    right:-110px;top:-120px;
+    background:var(--accent-soft);
+    opacity:.9;
+  }
+  header::after{
+    width:170px;height:170px;
+    right:60px;top:120px;
+    background:#F2E8FF;
+    opacity:.75;
+  }
+  .brand{
+    position:relative;
+    font-size:13px;
+    letter-spacing:.16em;
+    color:var(--muted);
+    margin-bottom:14px;
+  }
+  .topbar{
+    position:relative;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:12px;
+    margin-bottom:14px;
+  }
+  .topbar .brand{margin-bottom:0;}
+  .lang{
+    position:relative;
+    flex:none;
+    font-size:13px;
+    color:var(--accent);
+    text-decoration:none;
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:999px;
+    padding:5px 12px;
+  }
+  .lang:hover{border-color:var(--accent);}
+  h1{
+    position:relative;
+    margin:0 0 10px;
+    font-family:"Songti SC","Noto Serif SC",STSong,serif;
+    font-weight:700;
+    font-size:38px;
+    line-height:1.3;
+    letter-spacing:.02em;
+  }
+  h1 em{
+    font-style:normal;
+    color:var(--accent);
+  }
+  .meta{
+    position:relative;
+    color:var(--ink-soft);
+    font-size:14px;
+  }
+  .lead{
+    position:relative;
+    margin:22px 0 0;
+    padding:18px 20px;
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:16px;
+    color:var(--ink-soft);
+    font-size:15px;
+    line-height:1.8;
+  }
+  .lead strong{color:var(--accent);}
+  nav.toc{
+    margin:26px 0 0;
+    padding:18px 20px;
+    background:var(--accent-soft);
+    border-radius:16px;
+  }
+  nav.toc p{
+    margin:0 0 10px;
+    font-size:12px;
+    letter-spacing:.14em;
+    color:var(--accent);
+  }
+  nav.toc ol{
+    margin:0;
+    padding-left:1.2em;
+    font-size:14px;
+    color:var(--ink-soft);
+  }
+  nav.toc li{margin:3px 0;}
+  nav.toc a{color:inherit;text-decoration:none;border-bottom:1px solid transparent;}
+  nav.toc a:hover{border-color:var(--accent);color:var(--accent);}
+  section{
+    margin-top:34px;
+    padding-top:6px;
+  }
+  h2{
+    display:flex;
+    align-items:baseline;
+    gap:10px;
+    margin:0 0 12px;
+    font-family:"Songti SC","Noto Serif SC",STSong,serif;
+    font-size:21px;
+    line-height:1.5;
+    letter-spacing:.01em;
+  }
+  h2 span{
+    flex:none;
+    font-family:ui-monospace,SFMono-Regular,Menlo,monospace;
+    font-size:12px;
+    font-weight:600;
+    color:var(--accent);
+    background:var(--accent-soft);
+    border-radius:6px;
+    padding:2px 7px;
+    transform:translateY(-2px);
+  }
+  p{margin:0 0 12px;}
+  ul{margin:0 0 12px;padding-left:1.25em;}
+  li{margin:6px 0;}
+  .card{
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:16px;
+    padding:18px 20px;
+    margin:0 0 14px;
+  }
+  .card p:last-child,.card ul:last-child{margin-bottom:0;}
+  table{
+    width:100%;
+    border-collapse:collapse;
+    font-size:14px;
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:16px;
+    overflow:hidden;
+  }
+  th,td{
+    padding:12px 14px;
+    text-align:left;
+    vertical-align:top;
+    border-bottom:1px solid var(--line);
+  }
+  th{
+    background:var(--accent-soft);
+    color:var(--accent);
+    font-weight:600;
+    font-size:13px;
+    letter-spacing:.04em;
+  }
+  tr:last-child td{border-bottom:none;}
+  .table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;margin-bottom:14px;}
+  .table-scroll table{min-width:520px;}
+  .tag{
+    display:inline-block;
+    font-family:ui-monospace,SFMono-Regular,Menlo,monospace;
+    font-size:12px;
+    color:var(--accent);
+    background:var(--accent-soft);
+    border-radius:5px;
+    padding:1px 6px;
+    word-break:break-all;
+  }
+  .highlight{
+    border-left:3px solid var(--accent);
+    background:var(--card);
+    border-radius:0 14px 14px 0;
+    padding:16px 18px;
+  }
+  a{color:var(--accent);}
+  footer{
+    margin-top:48px;
+    padding-top:22px;
+    border-top:1px solid var(--line);
+    color:var(--muted);
+    font-size:13px;
+    line-height:1.9;
+  }
+  @media (max-width:480px){
+    h1{font-size:30px;}
+    header{padding-top:40px;}
+    body{font-size:15px;}
+  }
+  @media print{
+    body{background:#fff;}
+    header::before,header::after,nav.toc{display:none;}
+    .card,table,.lead{break-inside:avoid;}
+  }
+  .langs{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end;}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div class="topbar">
+      <div class="brand">響約 · PEAL</div>
+      <div class="langs"><a class="lang" href="privacy.html" lang="zh-CN">简体中文</a><a class="lang" href="privacy-en.html" lang="en">English</a></div>
+    </div>
+    <h1>隱私政策<br><em>資料只留在你的手機裡</em></h1>
+    <div class="meta">生效日期：2026 年 12 月 16 日 &nbsp;·&nbsp; 適用版本：1.0 及以上</div>
+
+    <div class="lead">
+      <strong>一句話說明：</strong>本應用沒有帳號、沒有伺服器、沒有廣告和統計。你的提醒、服藥記錄和語音內容只在本機處理與儲存，我們看不到，也拿不到。
+    </div>
+
+    <nav class="toc">
+      <p>目錄</p>
+      <ol>
+        <li><a href="#s1">關於本政策</a></li>
+        <li><a href="#s2">我們不收集、不上傳你的資訊</a></li>
+        <li><a href="#s3">權限與用途</a></li>
+        <li><a href="#s4">資料儲存與刪除</a></li>
+        <li><a href="#s5">第三方服務</a></li>
+        <li><a href="#s6">兒童隱私</a></li>
+        <li><a href="#s7">政策變更</a></li>
+        <li><a href="#s8">聯絡我們</a></li>
+        <li><a href="#s9">美國州隱私權（CCPA/CPRA）</a></li>
+        <li><a href="#s10">健康與用藥免責聲明</a></li>
+      </ol>
+    </nav>
+  </header>
+
+  <section id="s1">
+    <h2><span>01</span>關於本政策</h2>
+    <p>本政策適用於 iOS 應用「響約」（英文名 Peal，Bundle ID <span class="tag">com.hy2019.peal</span>，支援 iOS 26 及以上），由開發者獨立開發並發布。</p>
+    <p>本應用是一款強提醒鬧鐘工具，用於透過系統鬧鐘提醒你設定的重要事項、用藥與倒數計時。請在使用前閱讀本政策；繼續使用即表示你已理解並同意本政策。</p>
+  </section>
+
+  <section id="s2">
+    <h2><span>02</span>我們不收集、不上傳你的資訊</h2>
+    <div class="card">
+      <p>本應用沒有帳號體系，無需註冊或登入；沒有業務伺服器；不包含廣告、統計分析或遠端埋點；不會將你的資料傳送給我們或任何第三方。</p>
+      <p>你在應用內產生的全部內容只儲存在你的裝置本機，包括：</p>
+      <ul>
+        <li>提醒內容、日期時間、重複規則（含農曆）、提前提醒、分類與鈴聲設定；</li>
+        <li>用藥提醒的劑量備註、服藥確認時間與近 7 天服藥記錄；</li>
+        <li>語音建提醒時在本機轉寫出的文字，以及本機自然語言解析結果；</li>
+        <li>倒數計時、分類、主題色、語言等應用設定；</li>
+        <li>一次性買斷的解鎖狀態（由系統 StoreKit 在本機校驗並儲存）。</li>
+      </ul>
+      <p>本應用不會把這些內容上傳到任何伺服器，也不會向第三方出售、共享或轉讓。</p>
+    </div>
+  </section>
+
+  <section id="s3">
+    <h2><span>03</span>權限與用途</h2>
+    <p>本應用只使用以下系統能力，且均在本機完成：</p>
+    <div class="table-scroll">
+      <table>
+        <thead>
+          <tr><th>系統能力</th><th>用途</th><th>資料去向</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>系統鬧鐘<br><span class="tag">AlarmKit</span></td>
+            <td>在你設定的時間以系統鬧鐘全螢幕響鈴，穿透靜音與專注模式，確保提醒必達</td>
+            <td>由系統在本機排程，不連網；應用僅儲存提醒與系統鬧鐘的對應關係</td>
+          </tr>
+          <tr>
+            <td>麥克風<br><span class="tag">NSMicrophoneUsageDescription</span></td>
+            <td>你主動點擊語音建提醒時擷取語音，用於端側語音轉文字</td>
+            <td>音訊只在本機用於即時辨識，不儲存錄音、不上傳</td>
+          </tr>
+          <tr>
+            <td>語音辨識<br><span class="tag">NSSpeechRecognitionUsageDescription</span></td>
+            <td>把你說的話轉成文字，解析提醒時間與內容</td>
+            <td>優先使用端側辨識，轉寫文字僅用於填寫提醒表單，不上傳</td>
+          </tr>
+          <tr>
+            <td>即時活動與小工具<br><span class="tag">Live Activities / WidgetKit</span></td>
+            <td>在鎖定畫面、動態島或桌面顯示下一條鬧鐘與臨近倒數計時</td>
+            <td>透過 App Group <span class="tag">group.com.hy2019.peal</span> 在本機共享必要資訊</td>
+          </tr>
+          <tr>
+            <td>應用內購買<br><span class="tag">StoreKit</span></td>
+            <td>一次性買斷解鎖全部功能</td>
+            <td>支付與憑證由 Apple 處理，開發者不接觸你的支付資訊</td>
+          </tr>
+          <tr>
+            <td>檔案匯出與還原</td>
+            <td>由你主動匯出或匯入 JSON 備份</td>
+            <td>只讀寫你選擇的檔案位置，不自動上傳或同步</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="highlight">
+      <p>麥克風與語音辨識權限僅在你主動點擊語音輸入時申請；系統鬧鐘權限在你開啟提醒功能時申請。拒絕任一授權不影響手動建立提醒等其他功能，你可以隨時在系統設定中關閉。</p>
+    </div>
+  </section>
+
+  <section id="s4">
+    <h2><span>04</span>資料儲存與刪除</h2>
+    <ul>
+      <li>所有資料儲存在應用沙箱的本機資料庫及 App Group 共享容器中，不上傳雲端；</li>
+      <li>在應用內刪除單條提醒、服藥記錄或清空資料，即刪除對應內容；</li>
+      <li>解除安裝應用會刪除應用沙箱與 App Group 中的全部資料；</li>
+      <li>本應用不提供雲端同步；如果你開啟了系統的 iCloud 備份或電腦備份，應用資料可能隨系統備份一併儲存，該備份由你自行控制與管理；</li>
+      <li>建議你定期使用應用內的匯出功能自行備份，解除安裝或清除資料後無法復原。</li>
+    </ul>
+  </section>
+
+  <section id="s5">
+    <h2><span>05</span>第三方服務</h2>
+    <p>本應用不接入第三方廣告、統計、崩潰回報或雲端服務 SDK。</p>
+    <p>系統鬧鐘（AlarmKit）、語音辨識（Speech）、即時活動與小工具（WidgetKit）、應用內購買（StoreKit）均由 Apple 系統框架提供，在本機執行，不屬於本應用接入的第三方 SDK。你在 App Store 完成購買時，相關交易由 Apple 按其隱私政策處理。</p>
+  </section>
+
+  <section id="s6">
+    <h2><span>06</span>兒童隱私</h2>
+    <p>本應用面向有強提醒需求的用戶，不面向兒童單獨使用。本應用不主動收集任何個人資訊，也不會上傳資料。</p>
+  </section>
+
+  <section id="s7">
+    <h2><span>07</span>政策變更</h2>
+    <p>如本政策發生變更，我們會更新本頁面並修改生效日期。涉及資料處理方式的重大變更，會在應用內或本頁面顯著位置提示。</p>
+  </section>
+
+  <section id="s8">
+    <h2><span>08</span>聯絡我們</h2>
+    <div class="card">
+      <p>隱私問題、使用問題或建議，歡迎聯絡：</p>
+      <p><a href="mailto:babygrowthsupport@163.com">babygrowthsupport@163.com</a></p>
+    </div>
+  </section>
+
+  <section id="s9">
+    <h2><span>09</span>美國州隱私權（CCPA/CPRA）</h2>
+    <p>我們不會收集、出售、出租或共享你的個人資訊（包括 CCPA/CPRA 所定義的「出售」與「共享」），因此無需提供選擇退出出售或共享的入口。如你對美國州隱私權有疑問或希望行使相關權利，可透過下方郵箱聯絡我們。</p>
+  </section>
+
+  <section id="s10">
+    <h2><span>10</span>健康與用藥免責聲明</h2>
+    <p>本應用僅提供提醒工具，不提供醫療建議、診斷或治療；用藥安排與劑量請遵醫囑。ADHD 相關功能僅用於時間感知與專注輔助，不構成醫療建議或治療效果承諾。如遇緊急情況，請及時聯絡專業醫療人員或急救服務。</p>
+  </section>
+
+  <footer>
+    響約 Peal · 隱私政策 · <a href="privacy.html" lang="zh-CN">简体中文</a> · <a href="privacy-en.html" lang="en">English</a><br>
+    本頁面的最新版本以本地址發布的內容為準。
+  </footer>
+
+</div>
+</body>
+</html>
