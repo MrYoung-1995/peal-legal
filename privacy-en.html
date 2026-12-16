@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Privacy Policy · Peal</title>
+<meta name="description" content="Peal Privacy Policy: stored on-device only. No upload, no collection, no account, no ads, no analytics.">
+<style>
+  :root{
+    --bg:#F7F7FB;
+    --card:#FFFFFF;
+    --ink:#1C1C1E;
+    --ink-soft:#4E4E55;
+    --muted:#8A8A93;
+    --accent:#5E6AD2;
+    --accent-soft:#ECEEFC;
+    --line:#E6E6EE;
+  }
+  *{box-sizing:border-box;}
+  html{-webkit-text-size-adjust:100%;}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    font-size:16px;
+    line-height:1.85;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{
+    max-width:760px;
+    margin:0 auto;
+    padding:0 22px 72px;
+  }
+  header{
+    position:relative;
+    padding:56px 0 26px;
+    overflow:hidden;
+  }
+  header::before,
+  header::after{
+    content:"";
+    position:absolute;
+    border-radius:50%;
+    pointer-events:none;
+  }
+  header::before{
+    width:300px;height:300px;
+    right:-110px;top:-120px;
+    background:var(--accent-soft);
+    opacity:.9;
+  }
+  header::after{
+    width:170px;height:170px;
+    right:60px;top:120px;
+    background:#F2E8FF;
+    opacity:.75;
+  }
+  .brand{
+    position:relative;
+    font-size:13px;
+    letter-spacing:.16em;
+    color:var(--muted);
+    margin-bottom:14px;
+  }
+  .topbar{
+    position:relative;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:12px;
+    margin-bottom:14px;
+  }
+  .topbar .brand{margin-bottom:0;}
+  .lang{
+    position:relative;
+    flex:none;
+    font-size:13px;
+    color:var(--accent);
+    text-decoration:none;
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:999px;
+    padding:5px 12px;
+  }
+  .lang:hover{border-color:var(--accent);}
+  h1{
+    position:relative;
+    margin:0 0 10px;
+    font-family:"Songti SC","Noto Serif SC",STSong,serif;
+    font-weight:700;
+    font-size:38px;
+    line-height:1.3;
+    letter-spacing:.02em;
+  }
+  h1 em{
+    font-style:normal;
+    color:var(--accent);
+  }
+  .meta{
+    position:relative;
+    color:var(--ink-soft);
+    font-size:14px;
+  }
+  .lead{
+    position:relative;
+    margin:22px 0 0;
+    padding:18px 20px;
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:16px;
+    color:var(--ink-soft);
+    font-size:15px;
+    line-height:1.8;
+  }
+  .lead strong{color:var(--accent);}
+  nav.toc{
+    margin:26px 0 0;
+    padding:18px 20px;
+    background:var(--accent-soft);
+    border-radius:16px;
+  }
+  nav.toc p{
+    margin:0 0 10px;
+    font-size:12px;
+    letter-spacing:.14em;
+    color:var(--accent);
+  }
+  nav.toc ol{
+    margin:0;
+    padding-left:1.2em;
+    font-size:14px;
+    color:var(--ink-soft);
+  }
+  nav.toc li{margin:3px 0;}
+  nav.toc a{color:inherit;text-decoration:none;border-bottom:1px solid transparent;}
+  nav.toc a:hover{border-color:var(--accent);color:var(--accent);}
+  section{
+    margin-top:34px;
+    padding-top:6px;
+  }
+  h2{
+    display:flex;
+    align-items:baseline;
+    gap:10px;
+    margin:0 0 12px;
+    font-family:"Songti SC","Noto Serif SC",STSong,serif;
+    font-size:21px;
+    line-height:1.5;
+    letter-spacing:.01em;
+  }
+  h2 span{
+    flex:none;
+    font-family:ui-monospace,SFMono-Regular,Menlo,monospace;
+    font-size:12px;
+    font-weight:600;
+    color:var(--accent);
+    background:var(--accent-soft);
+    border-radius:6px;
+    padding:2px 7px;
+    transform:translateY(-2px);
+  }
+  p{margin:0 0 12px;}
+  ul{margin:0 0 12px;padding-left:1.25em;}
+  li{margin:6px 0;}
+  .card{
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:16px;
+    padding:18px 20px;
+    margin:0 0 14px;
+  }
+  .card p:last-child,.card ul:last-child{margin-bottom:0;}
+  table{
+    width:100%;
+    border-collapse:collapse;
+    font-size:14px;
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:16px;
+    overflow:hidden;
+  }
+  th,td{
+    padding:12px 14px;
+    text-align:left;
+    vertical-align:top;
+    border-bottom:1px solid var(--line);
+  }
+  th{
+    background:var(--accent-soft);
+    color:var(--accent);
+    font-weight:600;
+    font-size:13px;
+    letter-spacing:.04em;
+  }
+  tr:last-child td{border-bottom:none;}
+  .table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;margin-bottom:14px;}
+  .table-scroll table{min-width:520px;}
+  .tag{
+    display:inline-block;
+    font-family:ui-monospace,SFMono-Regular,Menlo,monospace;
+    font-size:12px;
+    color:var(--accent);
+    background:var(--accent-soft);
+    border-radius:5px;
+    padding:1px 6px;
+    word-break:break-all;
+  }
+  .highlight{
+    border-left:3px solid var(--accent);
+    background:var(--card);
+    border-radius:0 14px 14px 0;
+    padding:16px 18px;
+  }
+  a{color:var(--accent);}
+  footer{
+    margin-top:48px;
+    padding-top:22px;
+    border-top:1px solid var(--line);
+    color:var(--muted);
+    font-size:13px;
+    line-height:1.9;
+  }
+  @media (max-width:480px){
+    h1{font-size:30px;}
+    header{padding-top:40px;}
+    body{font-size:15px;}
+  }
+  @media print{
+    body{background:#fff;}
+    header::before,header::after,nav.toc{display:none;}
+    .card,table,.lead{break-inside:avoid;}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div class="topbar">
+      <div class="brand">PEAL · 不负所约</div>
+      <a class="lang" href="privacy.html" lang="zh-CN">简体中文</a>
+    </div>
+    <h1>Privacy Policy<br><em>Your data stays on your phone</em></h1>
+    <div class="meta">Effective December 16, 2026 &nbsp;·&nbsp; Applies to version 1.0 and later</div>
+
+    <div class="lead">
+      <strong>In short:</strong> no account, no server, no ads, no analytics. Your reminders, medication logs and voice content are processed and stored only on this device—we can't see them or get them.
+    </div>
+
+    <nav class="toc">
+      <p>Contents</p>
+      <ol>
+        <li><a href="#s1">About This Policy</a></li>
+        <li><a href="#s2">We Don't Collect or Upload Your Data</a></li>
+        <li><a href="#s3">Permissions &amp; Purposes</a></li>
+        <li><a href="#s4">Data Storage &amp; Deletion</a></li>
+        <li><a href="#s5">Third-Party Services</a></li>
+        <li><a href="#s6">Children's Privacy</a></li>
+        <li><a href="#s7">Policy Changes</a></li>
+        <li><a href="#s8">Contact Us</a></li>
+        <li><a href="#s9">U.S. State Privacy Rights (CCPA/CPRA)</a></li>
+        <li><a href="#s10">Health &amp; Medication Disclaimer</a></li>
+      </ol>
+    </nav>
+  </header>
+
+  <section id="s1">
+    <h2><span>01</span>About This Policy</h2>
+    <p>This policy applies to the iOS app &ldquo;Peal&rdquo; (Chinese name 不负所约, Bundle ID <span class="tag">com.hy2019.peal</span>, iOS 26 and later), independently developed and published by the developer.</p>
+    <p>Peal is a strong-reminder alarm tool that uses system alarms to remind you of important events, medication and countdowns. Please read this policy before use; continuing to use the app means you understand and agree to this policy.</p>
+  </section>
+
+  <section id="s2">
+    <h2><span>02</span>We Don't Collect or Upload Your Data</h2>
+    <div class="card">
+      <p>The app has no account system and requires no sign-up or login; it has no backend server; it contains no ads, analytics or remote tracking; and it never sends your data to us or any third party.</p>
+      <p>All content you create in the app is stored only on your device, including:</p>
+      <ul>
+        <li>Reminder content, date and time, repeat rules (including lunar dates), advance alerts, categories and ringtone settings;</li>
+        <li>Dose notes, medication confirmation times and medication logs for the last 7 days;</li>
+        <li>Text transcribed on-device when you create reminders by voice, and local natural-language parsing results;</li>
+        <li>App settings such as countdowns, categories, accent colors and language;</li>
+        <li>Lifetime purchase unlock status (verified and stored on-device by StoreKit).</li>
+      </ul>
+      <p>The app does not upload this content to any server, and does not sell, share or transfer it to third parties.</p>
+    </div>
+  </section>
+
+  <section id="s3">
+    <h2><span>03</span>Permissions &amp; Purposes</h2>
+    <p>The app uses only the following system capabilities, all handled on-device:</p>
+    <div class="table-scroll">
+      <table>
+        <thead>
+          <tr><th>System Capability</th><th>Purpose</th><th>Data Destination</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>System Alarm<br><span class="tag">AlarmKit</span></td>
+            <td>Rings as a full-screen system alarm at your set time, breaking through Silent and Focus modes so the reminder is never missed</td>
+            <td>Scheduled locally by the system, no network; the app only stores the link between reminders and system alarms</td>
+          </tr>
+          <tr>
+            <td>Microphone<br><span class="tag">NSMicrophoneUsageDescription</span></td>
+            <td>Captures audio only when you tap voice input, for on-device speech-to-text</td>
+            <td>Audio is used only for real-time recognition on-device; no recordings are saved or uploaded</td>
+          </tr>
+          <tr>
+            <td>Speech Recognition<br><span class="tag">NSSpeechRecognitionUsageDescription</span></td>
+            <td>Converts your speech to text to parse reminder time and content</td>
+            <td>Prefers on-device recognition; transcribed text is only used to fill the reminder form and is never uploaded</td>
+          </tr>
+          <tr>
+            <td>Live Activities &amp; Widgets<br><span class="tag">Live Activities / WidgetKit</span></td>
+            <td>Shows the next alarm and upcoming countdowns on the Lock Screen, Dynamic Island or Home Screen</td>
+            <td>Shares only necessary information on-device via App Group <span class="tag">group.com.hy2019.peal</span></td>
+          </tr>
+          <tr>
+            <td>In-App Purchase<br><span class="tag">StoreKit</span></td>
+            <td>One-time purchase to unlock all features</td>
+            <td>Payments and receipts are handled by Apple; the developer never accesses your payment information</td>
+          </tr>
+          <tr>
+            <td>File Export &amp; Restore</td>
+            <td>Lets you export or import JSON backups on your initiative</td>
+            <td>Reads and writes only the file location you choose; no automatic upload or sync</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="highlight">
+      <p>Microphone and Speech Recognition permissions are requested only when you tap voice input; System Alarm permission is requested when you enable reminders. Denying either does not affect manual reminder creation or other features, and you can turn them off anytime in Settings.</p>
+    </div>
+  </section>
+
+  <section id="s4">
+    <h2><span>04</span>Data Storage &amp; Deletion</h2>
+    <ul>
+      <li>All data is stored in the app's local database and App Group shared container; nothing is uploaded to the cloud;</li>
+      <li>Deleting a reminder, medication log or clearing data in the app deletes the corresponding content;</li>
+      <li>Uninstalling the app deletes all data in the app sandbox and App Group;</li>
+      <li>The app does not provide cloud sync. If you enable iCloud Backup or computer backups, app data may be included in your system backup, which you control and manage yourself;</li>
+      <li>We recommend regularly exporting a backup in the app; data cannot be recovered after uninstalling or clearing it.</li>
+    </ul>
+  </section>
+
+  <section id="s5">
+    <h2><span>05</span>Third-Party Services</h2>
+    <p>The app does not integrate third-party advertising, analytics, crash-reporting or cloud-service SDKs.</p>
+    <p>System Alarm (AlarmKit), Speech Recognition (Speech), Live Activities &amp; Widgets (WidgetKit) and In-App Purchase (StoreKit) are Apple system frameworks running on-device, not third-party SDKs integrated by the app. Purchases made on the App Store are handled by Apple under its privacy policy.</p>
+  </section>
+
+  <section id="s6">
+    <h2><span>06</span>Children's Privacy</h2>
+    <p>The app is intended for users who need strong reminders and is not directed at children. The app does not actively collect any personal information or upload data.</p>
+  </section>
+
+  <section id="s7">
+    <h2><span>07</span>Policy Changes</h2>
+    <p>If this policy changes, we will update this page and revise the effective date. Material changes to data practices will be highlighted in the app or on this page.</p>
+  </section>
+
+  <section id="s8">
+    <h2><span>08</span>Contact Us</h2>
+    <div class="card">
+      <p>For privacy questions, usage issues or suggestions, contact:</p>
+      <p><a href="mailto:babygrowthsupport@163.com">babygrowthsupport@163.com</a></p>
+    </div>
+  </section>
+
+  <section id="s9">
+    <h2><span>09</span>U.S. State Privacy Rights (CCPA/CPRA)</h2>
+    <p>We do not collect, sell, rent or share your personal information (including &ldquo;sale&rdquo; and &ldquo;sharing&rdquo; as defined by the CCPA/CPRA), so no opt-out from sale or sharing is required. If you have questions about your U.S. state privacy rights or wish to exercise them, contact us at the email below.</p>
+  </section>
+
+  <section id="s10">
+    <h2><span>10</span>Health &amp; Medication Disclaimer</h2>
+    <p>This app is a reminder tool only and does not provide medical advice, diagnosis or treatment. Follow your doctor's guidance on medication schedule and dosage. ADHD-related features are for time awareness and focus assistance only and do not constitute medical advice or a promise of treatment results. In an emergency, contact a healthcare professional or emergency services immediately.</p>
+  </section>
+
+  <footer>
+    Peal · Privacy Policy · <a href="privacy.html" lang="zh-CN">简体中文</a><br>
+    The latest version of this page is the content published at this address.
+  </footer>
+
+</div>
+</body>
+</html>

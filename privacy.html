@@ -63,6 +63,27 @@
     color:var(--muted);
     margin-bottom:14px;
   }
+  .topbar{
+    position:relative;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:12px;
+    margin-bottom:14px;
+  }
+  .topbar .brand{margin-bottom:0;}
+  .lang{
+    position:relative;
+    flex:none;
+    font-size:13px;
+    color:var(--accent);
+    text-decoration:none;
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:999px;
+    padding:5px 12px;
+  }
+  .lang:hover{border-color:var(--accent);}
   h1{
     position:relative;
     margin:0 0 10px;
@@ -216,7 +237,10 @@
 <div class="wrap">
 
   <header>
-    <div class="brand">不负所约 · PEAL</div>
+    <div class="topbar">
+      <div class="brand">不负所约 · PEAL</div>
+      <a class="lang" href="privacy-en.html" lang="en">English</a>
+    </div>
     <h1>隐私政策<br><em>数据只留在你的手机里</em></h1>
     <div class="meta">生效日期：2026 年 12 月 16 日 &nbsp;·&nbsp; 适用版本：1.0 及以上</div>
 
@@ -235,6 +259,8 @@
         <li><a href="#s6">儿童隐私</a></li>
         <li><a href="#s7">政策变更</a></li>
         <li><a href="#s8">联系我们</a></li>
+        <li><a href="#s9">美国州隐私权（CCPA/CPRA）</a></li>
+        <li><a href="#s10">健康与用药免责声明</a></li>
       </ol>
     </nav>
   </header>
@@ -343,8 +369,18 @@
     </div>
   </section>
 
+  <section id="s9">
+    <h2><span>09</span>美国州隐私权（CCPA/CPRA）</h2>
+    <p>我们不会收集、出售、出租或共享你的个人信息（包括 CCPA/CPRA 所定义的“出售”与“共享”），因此无需提供选择退出出售或共享的入口。如你对美国州隐私权有疑问或希望行使相关权利，可通过下方邮箱联系我们。</p>
+  </section>
+
+  <section id="s10">
+    <h2><span>10</span>健康与用药免责声明</h2>
+    <p>本应用仅提供提醒工具，不提供医疗建议、诊断或治疗；用药安排与剂量请遵医嘱。ADHD 相关功能仅用于时间感知与专注辅助，不构成医疗建议或治疗效果承诺。如遇紧急情况，请及时联系专业医疗人员或急救服务。</p>
+  </section>
+
   <footer>
-    不负所约 Peal · 隐私政策<br>
+    不负所约 Peal · 隐私政策 · <a href="privacy-en.html" lang="en">English</a><br>
     本页面的最新版本以本地址发布的内容为准。
   </footer>
 
