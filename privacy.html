@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>隐私政策 · 不负所约 Peal</title>
+<meta name="description" content="不负所约（Peal）隐私政策：纯本地存储，不上传、不收集、无账号、无广告、无统计。">
+<style>
+  :root{
+    --bg:#F7F7FB;
+    --card:#FFFFFF;
+    --ink:#1C1C1E;
+    --ink-soft:#4E4E55;
+    --muted:#8A8A93;
+    --accent:#5E6AD2;
+    --accent-soft:#ECEEFC;
+    --line:#E6E6EE;
+  }
+  *{box-sizing:border-box;}
+  html{-webkit-text-size-adjust:100%;}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    font-size:16px;
+    line-height:1.85;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{
+    max-width:760px;
+    margin:0 auto;
+    padding:0 22px 72px;
+  }
+  header{
+    position:relative;
+    padding:56px 0 26px;
+    overflow:hidden;
+  }
+  header::before,
+  header::after{
+    content:"";
+    position:absolute;
+    border-radius:50%;
+    pointer-events:none;
+  }
+  header::before{
+    width:300px;height:300px;
+    right:-110px;top:-120px;
+    background:var(--accent-soft);
+    opacity:.9;
+  }
+  header::after{
+    width:170px;height:170px;
+    right:60px;top:120px;
+    background:#F2E8FF;
+    opacity:.75;
+  }
+  .brand{
+    position:relative;
+    font-size:13px;
+    letter-spacing:.16em;
+    color:var(--muted);
+    margin-bottom:14px;
+  }
+  h1{
+    position:relative;
+    margin:0 0 10px;
+    font-family:"Songti SC","Noto Serif SC",STSong,serif;
+    font-weight:700;
+    font-size:38px;
+    line-height:1.3;
+    letter-spacing:.02em;
+  }
+  h1 em{
+    font-style:normal;
+    color:var(--accent);
+  }
+  .meta{
+    position:relative;
+    color:var(--ink-soft);
+    font-size:14px;
+  }
+  .lead{
+    position:relative;
+    margin:22px 0 0;
+    padding:18px 20px;
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:16px;
+    color:var(--ink-soft);
+    font-size:15px;
+    line-height:1.8;
+  }
+  .lead strong{color:var(--accent);}
+  nav.toc{
+    margin:26px 0 0;
+    padding:18px 20px;
+    background:var(--accent-soft);
+    border-radius:16px;
+  }
+  nav.toc p{
+    margin:0 0 10px;
+    font-size:12px;
+    letter-spacing:.14em;
+    color:var(--accent);
+  }
+  nav.toc ol{
+    margin:0;
+    padding-left:1.2em;
+    font-size:14px;
+    color:var(--ink-soft);
+  }
+  nav.toc li{margin:3px 0;}
+  nav.toc a{color:inherit;text-decoration:none;border-bottom:1px solid transparent;}
+  nav.toc a:hover{border-color:var(--accent);color:var(--accent);}
+  section{
+    margin-top:34px;
+    padding-top:6px;
+  }
+  h2{
+    display:flex;
+    align-items:baseline;
+    gap:10px;
+    margin:0 0 12px;
+    font-family:"Songti SC","Noto Serif SC",STSong,serif;
+    font-size:21px;
+    line-height:1.5;
+    letter-spacing:.01em;
+  }
+  h2 span{
+    flex:none;
+    font-family:ui-monospace,SFMono-Regular,Menlo,monospace;
+    font-size:12px;
+    font-weight:600;
+    color:var(--accent);
+    background:var(--accent-soft);
+    border-radius:6px;
+    padding:2px 7px;
+    transform:translateY(-2px);
+  }
+  p{margin:0 0 12px;}
+  ul{margin:0 0 12px;padding-left:1.25em;}
+  li{margin:6px 0;}
+  .card{
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:16px;
+    padding:18px 20px;
+    margin:0 0 14px;
+  }
+  .card p:last-child,.card ul:last-child{margin-bottom:0;}
+  table{
+    width:100%;
+    border-collapse:collapse;
+    font-size:14px;
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:16px;
+    overflow:hidden;
+  }
+  th,td{
+    padding:12px 14px;
+    text-align:left;
+    vertical-align:top;
+    border-bottom:1px solid var(--line);
+  }
+  th{
+    background:var(--accent-soft);
+    color:var(--accent);
+    font-weight:600;
+    font-size:13px;
+    letter-spacing:.04em;
+  }
+  tr:last-child td{border-bottom:none;}
+  .table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;margin-bottom:14px;}
+  .table-scroll table{min-width:520px;}
+  .tag{
+    display:inline-block;
+    font-family:ui-monospace,SFMono-Regular,Menlo,monospace;
+    font-size:12px;
+    color:var(--accent);
+    background:var(--accent-soft);
+    border-radius:5px;
+    padding:1px 6px;
+    word-break:break-all;
+  }
+  .highlight{
+    border-left:3px solid var(--accent);
+    background:var(--card);
+    border-radius:0 14px 14px 0;
+    padding:16px 18px;
+  }
+  a{color:var(--accent);}
+  footer{
+    margin-top:48px;
+    padding-top:22px;
+    border-top:1px solid var(--line);
+    color:var(--muted);
+    font-size:13px;
+    line-height:1.9;
+  }
+  @media (max-width:480px){
+    h1{font-size:30px;}
+    header{padding-top:40px;}
+    body{font-size:15px;}
+  }
+  @media print{
+    body{background:#fff;}
+    header::before,header::after,nav.toc{display:none;}
+    .card,table,.lead{break-inside:avoid;}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div class="brand">不负所约 · PEAL</div>
+    <h1>隐私政策<br><em>数据只留在你的手机里</em></h1>
+    <div class="meta">生效日期：2026 年 12 月 16 日 &nbsp;·&nbsp; 适用版本：1.0 及以上</div>
+
+    <div class="lead">
+      <strong>一句话说明：</strong>本应用没有账号、没有服务器、没有广告和统计。你的提醒、服药记录和语音内容只在本机处理与保存，我们看不到，也拿不到。
+    </div>
+
+    <nav class="toc">
+      <p>目录</p>
+      <ol>
+        <li><a href="#s1">关于本政策</a></li>
+        <li><a href="#s2">我们不收集、不上传你的信息</a></li>
+        <li><a href="#s3">权限与用途</a></li>
+        <li><a href="#s4">数据保存与删除</a></li>
+        <li><a href="#s5">第三方服务</a></li>
+        <li><a href="#s6">儿童隐私</a></li>
+        <li><a href="#s7">政策变更</a></li>
+        <li><a href="#s8">联系我们</a></li>
+      </ol>
+    </nav>
+  </header>
+
+  <section id="s1">
+    <h2><span>01</span>关于本政策</h2>
+    <p>本政策适用于 iOS 应用「不负所约」（英文名 Peal，Bundle ID <span class="tag">com.hy2019.peal</span>，支持 iOS 26 及以上），由开发者独立开发并发布。</p>
+    <p>本应用是一款强提醒闹钟工具，用于通过系统闹钟提醒你设定的重要事项、用药与倒计时。请在使用前阅读本政策；继续使用即表示你已理解并同意本政策。</p>
+  </section>
+
+  <section id="s2">
+    <h2><span>02</span>我们不收集、不上传你的信息</h2>
+    <div class="card">
+      <p>本应用没有账号体系，无需注册或登录；没有业务服务器；不包含广告、统计分析或远程埋点；不会将你的数据发送给我们或任何第三方。</p>
+      <p>你在应用内产生的全部内容只保存在你的设备本地，包括：</p>
+      <ul>
+        <li>提醒内容、日期时间、重复规则（含农历）、提前提醒、分类与铃声设置；</li>
+        <li>用药提醒的剂量备注、服药确认时间与近 7 天服药记录；</li>
+        <li>语音建提醒时在本机转写出的文字，以及你的本地自然语言解析结果；</li>
+        <li>倒计时、分类、主题色、语言等应用设置；</li>
+        <li>一次性买断的解锁状态（由系统 StoreKit 在本机校验并保存）。</li>
+      </ul>
+      <p>本应用不会把这些内容上传到任何服务器，也不会向第三方出售、共享或转让。</p>
+    </div>
+  </section>
+
+  <section id="s3">
+    <h2><span>03</span>权限与用途</h2>
+    <p>本应用只使用以下系统能力，且均在本机完成：</p>
+    <div class="table-scroll">
+      <table>
+        <thead>
+          <tr><th>系统能力</th><th>用途</th><th>数据去向</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>系统闹钟<br><span class="tag">AlarmKit</span></td>
+            <td>在你设定的时间以系统闹钟全屏响铃，穿透静音与专注模式，确保提醒必达</td>
+            <td>由系统在本机调度，不联网；应用仅保存提醒与系统闹钟的对应关系</td>
+          </tr>
+          <tr>
+            <td>麦克风<br><span class="tag">NSMicrophoneUsageDescription</span></td>
+            <td>你主动点击语音建提醒时采集语音，用于端侧语音转文字</td>
+            <td>音频只在本机用于实时识别，不保存录音、不上传</td>
+          </tr>
+          <tr>
+            <td>语音识别<br><span class="tag">NSSpeechRecognitionUsageDescription</span></td>
+            <td>把你说的话转成文字，解析提醒时间与内容</td>
+            <td>优先使用端侧识别，转写文本仅用于填写提醒表单，不上传</td>
+          </tr>
+          <tr>
+            <td>实时活动与小组件<br><span class="tag">Live Activities / WidgetKit</span></td>
+            <td>在锁屏、灵动岛或桌面展示下一条闹钟与临近倒计时</td>
+            <td>通过 App Group <span class="tag">group.com.hy2019.peal</span> 在本机共享必要信息</td>
+          </tr>
+          <tr>
+            <td>应用内购买<br><span class="tag">StoreKit</span></td>
+            <td>一次性买断解锁全部功能</td>
+            <td>支付与凭证由 Apple 处理，开发者不接触你的支付信息</td>
+          </tr>
+          <tr>
+            <td>文件导出与恢复</td>
+            <td>由你主动导出或导入 JSON 备份</td>
+            <td>只读写你选择的文件位置，不自动上传或同步</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="highlight">
+      <p>麦克风与语音识别权限仅在你主动点击语音输入时申请；系统闹钟权限在你开启提醒功能时申请。拒绝任一授权不影响手动创建提醒等其他功能，你可以随时在系统设置中关闭。</p>
+    </div>
+  </section>
+
+  <section id="s4">
+    <h2><span>04</span>数据保存与删除</h2>
+    <ul>
+      <li>所有数据保存在应用沙箱的本地数据库及 App Group 共享容器中，不上传云端；</li>
+      <li>在应用内删除单条提醒、服药记录或清空数据，即删除对应内容；</li>
+      <li>卸载应用会删除应用沙箱与 App Group 中的全部数据；</li>
+      <li>本应用不提供云同步；如果你开启了系统的 iCloud 备份或电脑备份，应用数据可能随系统备份一并保存，该备份由你自行控制与管理；</li>
+      <li>建议你定期使用应用内的导出功能自行备份，卸载或清除数据后无法恢复。</li>
+    </ul>
+  </section>
+
+  <section id="s5">
+    <h2><span>05</span>第三方服务</h2>
+    <p>本应用不接入第三方广告、统计、崩溃上报或云服务 SDK。</p>
+    <p>系统闹钟（AlarmKit）、语音识别（Speech）、实时活动与小组件（WidgetKit）、应用内购买（StoreKit）均由 Apple 系统框架提供，在本机运行，不属于本应用接入的第三方 SDK。你在 App Store 完成购买时，相关交易由 Apple 按其隐私政策处理。</p>
+  </section>
+
+  <section id="s6">
+    <h2><span>06</span>儿童隐私</h2>
+    <p>本应用面向有强提醒需求的用户，不面向儿童单独使用。本应用不主动收集任何个人信息，也不会上传数据。</p>
+  </section>
+
+  <section id="s7">
+    <h2><span>07</span>政策变更</h2>
+    <p>如本政策发生变更，我们会更新本页面并修改生效日期。涉及数据处理方式的重大变更，会在应用内或本页面显著位置提示。</p>
+  </section>
+
+  <section id="s8">
+    <h2><span>08</span>联系我们</h2>
+    <div class="card">
+      <p>隐私问题、使用问题或建议，欢迎联系：</p>
+      <p><a href="mailto:babygrowthsupport@163.com">babygrowthsupport@163.com</a></p>
+    </div>
+  </section>
+
+  <footer>
+    不负所约 Peal · 隐私政策<br>
+    本页面的最新版本以本地址发布的内容为准。
+  </footer>
+
+</div>
+</body>
+</html>
