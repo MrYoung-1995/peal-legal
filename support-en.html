@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Help & Support · Peal</title>
+<meta name="description" content="Peal Help & Support: FAQs, permissions, voice reminders, backup and restore, purchases and contact.">
+<style>
+  :root{
+    --bg:#F7F7FB;
+    --card:#FFFFFF;
+    --ink:#1C1C1E;
+    --ink-soft:#4E4E55;
+    --muted:#8A8A93;
+    --accent:#5E6AD2;
+    --accent-soft:#ECEEFC;
+    --line:#E6E6EE;
+  }
+  *{box-sizing:border-box;}
+  html{-webkit-text-size-adjust:100%;}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    font-size:16px;
+    line-height:1.85;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{
+    max-width:760px;
+    margin:0 auto;
+    padding:0 22px 72px;
+  }
+  header{
+    position:relative;
+    padding:56px 0 26px;
+    overflow:hidden;
+  }
+  header::before,
+  header::after{
+    content:"";
+    position:absolute;
+    border-radius:50%;
+    pointer-events:none;
+  }
+  header::before{
+    width:300px;height:300px;
+    right:-110px;top:-120px;
+    background:var(--accent-soft);
+    opacity:.9;
+  }
+  header::after{
+    width:170px;height:170px;
+    right:60px;top:120px;
+    background:#F2E8FF;
+    opacity:.75;
+  }
+  .brand{
+    position:relative;
+    font-size:13px;
+    letter-spacing:.16em;
+    color:var(--muted);
+    margin-bottom:14px;
+  }
+  .topbar{
+    position:relative;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:12px;
+    margin-bottom:14px;
+  }
+  .topbar .brand{margin-bottom:0;}
+  .lang{
+    position:relative;
+    flex:none;
+    font-size:13px;
+    color:var(--accent);
+    text-decoration:none;
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:999px;
+    padding:5px 12px;
+  }
+  .lang:hover{border-color:var(--accent);}
+  h1{
+    position:relative;
+    margin:0 0 10px;
+    font-family:"Songti SC","Noto Serif SC",STSong,serif;
+    font-weight:700;
+    font-size:38px;
+    line-height:1.3;
+    letter-spacing:.02em;
+  }
+  h1 em{
+    font-style:normal;
+    color:var(--accent);
+  }
+  .meta{
+    position:relative;
+    color:var(--ink-soft);
+    font-size:14px;
+  }
+  .lead{
+    position:relative;
+    margin:22px 0 0;
+    padding:18px 20px;
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:16px;
+    color:var(--ink-soft);
+    font-size:15px;
+    line-height:1.8;
+  }
+  .lead strong{color:var(--accent);}
+  nav.toc{
+    margin:26px 0 0;
+    padding:18px 20px;
+    background:var(--accent-soft);
+    border-radius:16px;
+  }
+  nav.toc p{
+    margin:0 0 10px;
+    font-size:12px;
+    letter-spacing:.14em;
+    color:var(--accent);
+  }
+  nav.toc ol{
+    margin:0;
+    padding-left:1.2em;
+    font-size:14px;
+    color:var(--ink-soft);
+  }
+  nav.toc li{margin:3px 0;}
+  nav.toc a{color:inherit;text-decoration:none;border-bottom:1px solid transparent;}
+  nav.toc a:hover{border-color:var(--accent);color:var(--accent);}
+  section{
+    margin-top:34px;
+    padding-top:6px;
+  }
+  h2{
+    display:flex;
+    align-items:baseline;
+    gap:10px;
+    margin:0 0 12px;
+    font-family:"Songti SC","Noto Serif SC",STSong,serif;
+    font-size:21px;
+    line-height:1.5;
+    letter-spacing:.01em;
+  }
+  h2 span{
+    flex:none;
+    font-family:ui-monospace,SFMono-Regular,Menlo,monospace;
+    font-size:12px;
+    font-weight:600;
+    color:var(--accent);
+    background:var(--accent-soft);
+    border-radius:6px;
+    padding:2px 7px;
+    transform:translateY(-2px);
+  }
+  p{margin:0 0 12px;}
+  ul{margin:0 0 12px;padding-left:1.25em;}
+  li{margin:6px 0;}
+  .card{
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:16px;
+    padding:18px 20px;
+    margin:0 0 14px;
+  }
+  .card p:last-child,.card ul:last-child{margin-bottom:0;}
+  table{
+    width:100%;
+    border-collapse:collapse;
+    font-size:14px;
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:16px;
+    overflow:hidden;
+  }
+  th,td{
+    padding:12px 14px;
+    text-align:left;
+    vertical-align:top;
+    border-bottom:1px solid var(--line);
+  }
+  th{
+    background:var(--accent-soft);
+    color:var(--accent);
+    font-weight:600;
+    font-size:13px;
+    letter-spacing:.04em;
+  }
+  tr:last-child td{border-bottom:none;}
+  .table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;margin-bottom:14px;}
+  .table-scroll table{min-width:520px;}
+  .tag{
+    display:inline-block;
+    font-family:ui-monospace,SFMono-Regular,Menlo,monospace;
+    font-size:12px;
+    color:var(--accent);
+    background:var(--accent-soft);
+    border-radius:5px;
+    padding:1px 6px;
+    word-break:break-all;
+  }
+  .highlight{
+    border-left:3px solid var(--accent);
+    background:var(--card);
+    border-radius:0 14px 14px 0;
+    padding:16px 18px;
+  }
+  a{color:var(--accent);}
+  footer{
+    margin-top:48px;
+    padding-top:22px;
+    border-top:1px solid var(--line);
+    color:var(--muted);
+    font-size:13px;
+    line-height:1.9;
+  }
+  @media (max-width:480px){
+    h1{font-size:30px;}
+    header{padding-top:40px;}
+    body{font-size:15px;}
+  }
+  @media print{
+    body{background:#fff;}
+    header::before,header::after,nav.toc{display:none;}
+    .card,table,.lead{break-inside:avoid;}
+  }
+  .langs{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end;}
+  q{quotes:"“" "”";}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div class="topbar">
+      <div class="brand">PEAL · 不负所约</div>
+      <div class="langs"><a class="lang" href="support.html" lang="zh-CN">简体中文</a><a class="lang" href="support-zh-hant.html" lang="zh-Hant">繁體中文</a></div>
+    </div>
+    <h1>Help &amp; Support<br><em>Start here if something isn't working</em></h1>
+    <div class="meta">Applies to Peal 1.0 and later</div>
+
+    <div class="lead">
+      <strong>Need a hand?</strong> Below are answers to common questions and troubleshooting steps. If you still need help, email <a href="mailto:babygrowthsupport@163.com">babygrowthsupport@163.com</a>; we usually reply within 1–2 business days.
+    </div>
+
+    <nav class="toc">
+      <p>Contents</p>
+      <ol>
+        <li><a href="#s1">Contact Us</a></li>
+        <li><a href="#s2">FAQ</a></li>
+        <li><a href="#s3">Permissions & System Settings</a></li>
+        <li><a href="#s4">Voice Reminders</a></li>
+        <li><a href="#s5">Backup & Restore</a></li>
+        <li><a href="#s6">Purchases & Restore Purchase</a></li>
+        <li><a href="#s7">Disclaimer</a></li>
+      </ol>
+    </nav>
+  </header>
+
+  <section id="s1">
+    <h2><span>01</span>Contact Us</h2>
+    <div class="card">
+      <p>Questions about usage, purchases, privacy or feature suggestions? Get in touch:</p>
+      <p><a href="mailto:babygrowthsupport@163.com">babygrowthsupport@163.com</a></p>
+      <p>To help us respond faster, please include your iPhone model, iOS version, app version, the steps that led to the issue, and (optional) screenshots. Please do not send verification codes, payment passwords or other sensitive information by email.</p>
+    </div>
+  </section>
+  <section id="s2">
+    <h2><span>02</span>FAQ</h2>
+    <div class="card">
+      <p><strong>My alarm didn't ring. What should I do?</strong></p>
+      <ul>
+        <li>Open the app's Settings → Alarm Permission and make sure it is allowed. If not, tap "Enable" and approve the system prompt;</li>
+        <li>Check the reminder's time, date and repeat rule, and confirm the reminder appears on the Home screen;</li>
+        <li>Check that the permission has not been turned off in iOS Settings → Peal → Alarms;</li>
+        <li>Peal uses system alarms (AlarmKit), which ring even in Silent and Focus modes. Still, make sure the system alarm/media volume is not at minimum;</li>
+        <li>Uninstalling the app also removes registered system alarms. After reinstalling you will need to create reminders again.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <p><strong>How do I edit or delete a reminder?</strong></p>
+      <p>Open a reminder from the Home screen or the reminder list to edit time, repeat rule, early alert, category and ringtone. Deleting a reminder also cancels its system alarm.</p>
+    </div>
+    <div class="card">
+      <p><strong>Which dates and repeat rules are supported?</strong></p>
+      <p>Gregorian and lunar dates; daily, weekdays, weekly, monthly and yearly repeats; early alerts such as 10 minutes, 30 minutes, 1 hour and 1 day before. Countdown reminders can be set from 5 to 240 minutes.</p>
+    </div>
+    <div class="card">
+      <p><strong>The widget or Live Activity isn't showing?</strong></p>
+      <p>First make sure Live Activities are enabled in the app's Settings and that system notifications are allowed. The Lock Screen, Dynamic Island and Home Screen widget show the next reminder and upcoming countdowns; refresh timing is scheduled by the system and may be briefly delayed.</p>
+    </div>
+    <div class="card">
+      <p><strong>Does the app require an account or network connection?</strong></p>
+      <p>No. There is no account, no server, no ads and no analytics. Reminders and medication logs stay only on your device. See the <a href="privacy-en.html">Privacy Policy</a>.</p>
+    </div>
+  </section>
+  <section id="s3">
+    <h2><span>03</span>Permissions & System Settings</h2>
+    <div class="card">
+      <ul>
+        <li><strong>Alarm permission (AlarmKit)</strong>: rings as a full-screen system alarm at your set time, breaking through Silent and Focus modes;</li>
+        <li><strong>Microphone and Speech Recognition</strong>: requested only when you tap voice input, to transcribe your speech to text on-device;</li>
+        <li>Denying a permission does not affect manual reminders, countdowns, medication logs or other features;</li>
+        <li>To re-enable or turn off permissions, go to iPhone Settings → Peal.</li>
+      </ul>
+    </div>
+  </section>
+  <section id="s4">
+    <h2><span>04</span>Voice Reminders</h2>
+    <div class="card">
+      <p>Voice reminders support Simplified Chinese, Traditional Chinese, Cantonese (Simplified), Cantonese (Traditional) and English. First choose the language you will speak in the app's Settings → App Language, then open the voice panel and speak or tap a sample sentence.</p>
+      <ul>
+        <li>Speech recognition prefers on-device processing; transcribed text is only used to fill the reminder form and is never uploaded;</li>
+        <li>In Chinese or Cantonese, you can say things like “15 分钟后提醒我关火”, “下个礼拜五抢演唱会飞提前 10 分钟提我” or “每日朝早 8 点半提我食药”;</li>
+        <li>In English, you can say “Remind me to turn off the stove in 15 minutes” or “Take medicine at 8:30 every morning”;</li>
+        <li>Cantonese recognition depends on whether the system provides the corresponding language pack. If recognition is unavailable or unresponsive, check iOS Settings → Accessibility → Voice → Dictation Languages, or type the reminder instead.</li>
+      </ul>
+    </div>
+  </section>
+  <section id="s5">
+    <h2><span>05</span>Backup & Restore</h2>
+    <div class="card">
+      <ul>
+        <li><strong>Export</strong>: app Settings → Export JSON Backup (including medication logs), then choose where to save it (e.g. Files);</li>
+        <li><strong>Restore</strong>: app Settings → Restore from JSON Backup, then pick a previously exported file;</li>
+        <li>The app does not offer cloud sync. Uninstalling the app or clearing data deletes on-device content; export a backup before changing phones, reinstalling or clearing data;</li>
+        <li>You keep the backup file yourself; the app never uploads or syncs it.</li>
+      </ul>
+    </div>
+  </section>
+  <section id="s6">
+    <h2><span>06</span>Purchases & Restore Purchase</h2>
+    <div class="card">
+      <ul>
+        <li>The full version is a one-time purchase with lifetime access—no subscription and no auto-renewal;</li>
+        <li>After changing devices or reinstalling, go to Settings → Restore Purchase with the same Apple ID to restore access;</li>
+        <li>Payment, refunds and billing are handled by Apple. To request a refund, use Apple's official channels;</li>
+        <li>If Restore Purchase fails, make sure you are signed in with the Apple ID used for the purchase, check your network and try again. If it still fails, email us.</li>
+      </ul>
+    </div>
+  </section>
+  <section id="s7">
+    <h2><span>07</span>Disclaimer</h2>
+    <div class="highlight">
+      <p>This app is a reminder tool only and does not provide medical advice, diagnosis or treatment. Follow your doctor's guidance on medication schedule and dosage. ADHD-related features are for time awareness and focus assistance only and do not constitute medical advice or a promise of treatment results. In an emergency, contact a healthcare professional or emergency services immediately.</p>
+    </div>
+  </section>
+
+  <footer>
+    Peal · Help &amp; Support · <a href="privacy-en.html">Privacy Policy</a> · <a href="support.html" lang="zh-CN">简体中文</a> · <a href="support-zh-hant.html" lang="zh-Hant">繁體中文</a><br>
+    The latest version of this page is the content published at this address.
+  </footer>
+
+</div>
+</body>
+</html>
