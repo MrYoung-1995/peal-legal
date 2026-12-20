@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>개인정보 처리방침 · Peal</title>
+<meta name="description" content="Peal 개인정보 처리방침: 데이터는 기기에만 저장됩니다. 업로드 없음, 수집 없음, 계정 없음, 광고 없음, 통계 없음.">
+<style>
+  :root{
+    --bg:#F7F7FB;
+    --card:#FFFFFF;
+    --ink:#1C1C1E;
+    --ink-soft:#4E4E55;
+    --muted:#8A8A93;
+    --accent:#5E6AD2;
+    --accent-soft:#ECEEFC;
+    --line:#E6E6EE;
+  }
+  *{box-sizing:border-box;}
+  html{-webkit-text-size-adjust:100%;}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;
+    font-size:16px;
+    line-height:1.85;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{
+    max-width:760px;
+    margin:0 auto;
+    padding:0 22px 72px;
+  }
+  header{
+    position:relative;
+    padding:56px 0 26px;
+    overflow:hidden;
+  }
+  header::before,
+  header::after{
+    content:"";
+    position:absolute;
+    border-radius:50%;
+    pointer-events:none;
+  }
+  header::before{
+    width:300px;height:300px;
+    right:-110px;top:-120px;
+    background:var(--accent-soft);
+    opacity:.9;
+  }
+  header::after{
+    width:170px;height:170px;
+    right:60px;top:120px;
+    background:#F2E8FF;
+    opacity:.75;
+  }
+  .brand{
+    position:relative;
+    font-size:13px;
+    letter-spacing:.16em;
+    color:var(--muted);
+    margin-bottom:14px;
+  }
+  .topbar{
+    position:relative;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:12px;
+    margin-bottom:14px;
+  }
+  .topbar .brand{margin-bottom:0;}
+  .lang{
+    position:relative;
+    flex:none;
+    font-size:13px;
+    color:var(--accent);
+    text-decoration:none;
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:999px;
+    padding:5px 12px;
+  }
+  .lang:hover{border-color:var(--accent);}
+  h1{
+    position:relative;
+    margin:0 0 10px;
+    font-family:"AppleMyungjo","Noto Serif KR","Batang",serif;
+    font-weight:700;
+    font-size:38px;
+    line-height:1.3;
+    letter-spacing:.02em;
+  }
+  h1 em{
+    font-style:normal;
+    color:var(--accent);
+  }
+  .meta{
+    position:relative;
+    color:var(--ink-soft);
+    font-size:14px;
+  }
+  .lead{
+    position:relative;
+    margin:22px 0 0;
+    padding:18px 20px;
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:16px;
+    color:var(--ink-soft);
+    font-size:15px;
+    line-height:1.8;
+  }
+  .lead strong{color:var(--accent);}
+  nav.toc{
+    margin:26px 0 0;
+    padding:18px 20px;
+    background:var(--accent-soft);
+    border-radius:16px;
+  }
+  nav.toc p{
+    margin:0 0 10px;
+    font-size:12px;
+    letter-spacing:.14em;
+    color:var(--accent);
+  }
+  nav.toc ol{
+    margin:0;
+    padding-left:1.2em;
+    font-size:14px;
+    color:var(--ink-soft);
+  }
+  nav.toc li{margin:3px 0;}
+  nav.toc a{color:inherit;text-decoration:none;border-bottom:1px solid transparent;}
+  nav.toc a:hover{border-color:var(--accent);color:var(--accent);}
+  section{
+    margin-top:34px;
+    padding-top:6px;
+  }
+  h2{
+    display:flex;
+    align-items:baseline;
+    gap:10px;
+    margin:0 0 12px;
+    font-family:"AppleMyungjo","Noto Serif KR","Batang",serif;
+    font-size:21px;
+    line-height:1.5;
+    letter-spacing:.01em;
+  }
+  h2 span{
+    flex:none;
+    font-family:ui-monospace,SFMono-Regular,Menlo,monospace;
+    font-size:12px;
+    font-weight:600;
+    color:var(--accent);
+    background:var(--accent-soft);
+    border-radius:6px;
+    padding:2px 7px;
+    transform:translateY(-2px);
+  }
+  p{margin:0 0 12px;}
+  ul{margin:0 0 12px;padding-left:1.25em;}
+  li{margin:6px 0;}
+  .card{
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:16px;
+    padding:18px 20px;
+    margin:0 0 14px;
+  }
+  .card p:last-child,.card ul:last-child{margin-bottom:0;}
+  table{
+    width:100%;
+    border-collapse:collapse;
+    font-size:14px;
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:16px;
+    overflow:hidden;
+  }
+  th,td{
+    padding:12px 14px;
+    text-align:left;
+    vertical-align:top;
+    border-bottom:1px solid var(--line);
+  }
+  th{
+    background:var(--accent-soft);
+    color:var(--accent);
+    font-weight:600;
+    font-size:13px;
+    letter-spacing:.04em;
+  }
+  tr:last-child td{border-bottom:none;}
+  .table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;margin-bottom:14px;}
+  .table-scroll table{min-width:520px;}
+  .tag{
+    display:inline-block;
+    font-family:ui-monospace,SFMono-Regular,Menlo,monospace;
+    font-size:12px;
+    color:var(--accent);
+    background:var(--accent-soft);
+    border-radius:5px;
+    padding:1px 6px;
+    word-break:break-all;
+  }
+  .highlight{
+    border-left:3px solid var(--accent);
+    background:var(--card);
+    border-radius:0 14px 14px 0;
+    padding:16px 18px;
+  }
+  a{color:var(--accent);}
+  footer{
+    margin-top:48px;
+    padding-top:22px;
+    border-top:1px solid var(--line);
+    color:var(--muted);
+    font-size:13px;
+    line-height:1.9;
+  }
+  @media (max-width:480px){
+    h1{font-size:30px;}
+    header{padding-top:40px;}
+    body{font-size:15px;}
+  }
+  @media print{
+    body{background:#fff;}
+    header::before,header::after,nav.toc{display:none;}
+    .card,table,.lead{break-inside:avoid;}
+  }
+  .langs{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end;}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div class="topbar">
+      <div class="brand">PEAL · Peal</div>
+      <div class="langs"><a class="lang" href="privacy.html" lang="zh-CN">简体中文</a><a class="lang" href="privacy-zh-hant.html" lang="zh-Hant">繁體中文</a><a class="lang" href="privacy-en.html" lang="en">English</a><a class="lang" href="privacy-ja.html" lang="ja">日本語</a><a class="lang" href="privacy-ko.html" lang="ko">한국어</a></div>
+    </div>
+    <h1>개인정보 처리방침<br><em>데이터는 휴대폰에만 남습니다</em></h1>
+    <div class="meta">시행일: 2026년 12월 16일 &nbsp;·&nbsp; 적용 버전: 1.0 이상</div>
+
+    <div class="lead">
+      <strong>한 줄 요약:</strong> 이 앱에는 계정도, 서버도, 광고도, 통계도 없습니다. 리마인더, 복용 기록, 음성 내용은 모두 이 기기에서만 처리·저장되며 개발자는 볼 수도, 가져갈 수도 없습니다.
+    </div>
+
+    <nav class="toc">
+      <p>목차</p>
+      <ol>
+        <li><a href="#s1">이 정책에 대하여</a></li>
+        <li><a href="#s2">당사는 귀하의 정보를 수집하거나 업로드하지 않습니다</a></li>
+        <li><a href="#s3">권한 및 용도</a></li>
+        <li><a href="#s4">데이터 저장 및 삭제</a></li>
+        <li><a href="#s5">제3자 서비스</a></li>
+        <li><a href="#s6">아동 개인정보</a></li>
+        <li><a href="#s7">정책 변경</a></li>
+        <li><a href="#s8">문의하기</a></li>
+        <li><a href="#s9">미국 주 개인정보 보호 권리(CCPA/CPRA)</a></li>
+        <li><a href="#s10">건강 및 복용 면책</a></li>
+      </ol>
+    </nav>
+  </header>
+
+  <section id="s1">
+    <h2><span>01</span>이 정책에 대하여</h2>
+    <p>이 정책은 iOS 앱 'Peal'(영문명 Peal, Bundle ID <span class="tag">com.hy2019.peal</span>, iOS 26 이상 지원)에 적용되며 개발자가 독립적으로 개발·배포합니다.</p>
+    <p>이 앱은 강력 알림 알람 도구로, 시스템 알람을 통해 설정한 중요 일정, 복용, 카운트다운을 알려줍니다. 사용 전에 이 정책을 읽어 주세요; 계속 사용하면 이 정책을 이해하고 동의한 것으로 간주합니다.</p>
+  </section>
+
+  <section id="s2">
+    <h2><span>02</span>당사는 귀하의 정보를 수집하거나 업로드하지 않습니다</h2>
+    <div class="card">
+      <p>이 앱은 계정 체계가 없어 가입이나 로그인이 필요 없습니다; 업무 서버도 없습니다; 광고, 통계 분석, 원격 계측도 포함하지 않습니다; 귀하의 데이터를 당사나 제3자에게 전송하지 않습니다.</p>
+      <p>앱에서 생성한 모든 내용은 기기에만 저장됩니다. 대상:</p>
+      <ul>
+        <li>리마인더 내용, 날짜·시간, 반복 규칙(음력 포함), 사전 알림, 카테고리 및 벨소리 설정;</li>
+        <li>복약 리마인더의 용량 메모, 복용 확인 시간과 최근 7일 복용 기록;</li>
+        <li>음성으로 리마인더를 만들 때 기기에서 전사한 텍스트와 로컬 자연어 분석 결과;</li>
+        <li>카운트다운, 카테고리, 강조 색상, 언어 등 앱 설정;</li>
+        <li>일회성 구매 잠금 해제 상태(StoreKit이 기기에서 검증·저장).</li>
+      </ul>
+      <p>이 앱은 해당 내용을 어떤 서버에도 업로드하지 않으며 제3자에게 판매, 공유, 양도하지 않습니다.</p>
+    </div>
+  </section>
+
+  <section id="s3">
+    <h2><span>03</span>권한 및 용도</h2>
+    <p>이 앱은 다음 시스템 기능만 사용하며 모두 기기 내에서 처리됩니다:</p>
+    <div class="table-scroll">
+      <table>
+        <thead>
+          <tr><th>시스템 기능</th><th>용도</th><th>데이터 저장 위치</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>시스템 알람<br><span class="tag">AlarmKit</span></td>
+            <td>설정한 시간에 시스템 알람을 전체 화면으로 울려 무음 및 집중 모드를 뚫고 리마인더를 반드시 전달합니다</td>
+            <td>시스템이 기기 내에서 예약하며 네트워크 없음; 앱은 리마인더와 시스템 알람의 대응 관계만 저장</td>
+          </tr>
+          <tr>
+            <td>마이크<br><span class="tag">NSMicrophoneUsageDescription</span></td>
+            <td>음성 리마인더를 직접 눌렀을 때만 음성을 수집하며 기기 내 음성-텍스트 변환에 사용</td>
+            <td>음성은 기기 내 실시간 인식에만 사용되며 녹음 저장이나 업로드가 없습니다</td>
+          </tr>
+          <tr>
+            <td>음성 인식<br><span class="tag">NSSpeechRecognitionUsageDescription</span></td>
+            <td>말한 내용을 텍스트로 바꿔 리마인더 시간과 내용을 분석합니다</td>
+            <td>기기 내 인식을 우선하며, 전사 텍스트는 리마인더 입력에만 사용되고 업로드되지 않습니다</td>
+          </tr>
+          <tr>
+            <td>라이브 액티비티 및 위젯<br><span class="tag">Live Activities / WidgetKit</span></td>
+            <td>잠금 화면, 다이내믹 아일랜드, 홈 화면에 다음 알람과 임박 카운트다운 표시</td>
+            <td>App Group <span class="tag">group.com.hy2019.peal</span>을 통해 기기 내에서 필요한 정보만 공유</td>
+          </tr>
+          <tr>
+            <td>인앱 구매<br><span class="tag">StoreKit</span></td>
+            <td>일회성 구매로 모든 기능 잠금 해제</td>
+            <td>결제와 영수증은 Apple이 처리하며 개발자는 결제 정보에 접근하지 않습니다</td>
+          </tr>
+          <tr>
+            <td>파일 내보내기 및 복원</td>
+            <td>사용자가 직접 JSON 백업을 내보내거나 가져오기</td>
+            <td>선택한 파일 위치만 읽고 쓰며 자동 업로드나 동기화는 하지 않습니다</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="highlight">
+      <p>마이크 및 음성 인식 권한은 음성 입력을 직접 누를 때만 요청되며, 시스템 알람 권한은 리마인더 기능을 켤 때 요청됩니다. 어느 권한을 거부해도 수동 리마인더 생성 등 다른 기능에는 영향이 없으며 언제든 시스템 설정에서 끌 수 있습니다.</p>
+    </div>
+  </section>
+
+  <section id="s4">
+    <h2><span>04</span>데이터 저장 및 삭제</h2>
+    <ul>
+      <li>모든 데이터는 앱 샌드박스의 로컬 데이터베이스 및 App Group 공유 컨테이너에 저장되며 클라우드에 업로드되지 않습니다;</li>
+      <li>앱 내에서 리마인더, 복용 기록을 삭제하거나 데이터를 지우면 해당 내용이 삭제됩니다;</li>
+      <li>앱을 삭제하면 앱 샌드박스 및 App Group의 모든 데이터가 삭제됩니다;</li>
+      <li>이 앱은 클라우드 동기화를 제공하지 않습니다; 시스템 iCloud 백업이나 컴퓨터 백업을 켜면 앱 데이터가 시스템 백업에 함께 저장될 수 있으며 해당 백업은 사용자가 직접 관리해야 합니다;</li>
+      <li>앱 내 내보내기 기능으로 정기적으로 백업하는 것을 권장합니다. 삭제 또는 데이터 초기화 후에는 복원할 수 없습니다.</li>
+    </ul>
+  </section>
+
+  <section id="s5">
+    <h2><span>05</span>제3자 서비스</h2>
+    <p>이 앱은 제3자 광고, 통계, 충돌 보고 또는 클라우드 서비스 SDK를 포함하지 않습니다.</p>
+    <p>시스템 알람(AlarmKit), 음성 인식(Speech), 라이브 액티비티 및 위젯(WidgetKit), 인앱 구매(StoreKit)는 모두 Apple 시스템 프레임워크가 제공하며 기기에서 실행되고, 이 앱이 포함한 제3자 SDK가 아닙니다. App Store에서 구매를 완료하면 해당 거래는 Apple이 개인정보 처리방침에 따라 처리합니다.</p>
+  </section>
+
+  <section id="s6">
+    <h2><span>06</span>아동 개인정보</h2>
+    <p>이 앱은 강력 알림이 필요한 사용자를 위한 것이며 아동이 단독으로 사용하는 것을 대상으로 하지 않습니다. 개인정보를 능동적으로 수집하지 않으며 데이터를 업로드하지 않습니다.</p>
+  </section>
+
+  <section id="s7">
+    <h2><span>07</span>정책 변경</h2>
+    <p>이 정책이 변경되면 이 페이지를 업데이트하고 시행일을 수정합니다. 데이터 처리 방식에 관한 중대한 변경은 앱 내 또는 이 페이지의 눈에 띄는 곳에서 안내합니다.</p>
+  </section>
+
+  <section id="s8">
+    <h2><span>08</span>문의하기</h2>
+    <div class="card">
+      <p>개인정보, 사용, 제안 관련 문의는 언제든 연락해 주세요:</p>
+      <p><a href="mailto:babygrowthsupport@163.com">babygrowthsupport@163.com</a></p>
+    </div>
+  </section>
+
+  <section id="s9">
+    <h2><span>09</span>미국 주 개인정보 보호 권리(CCPA/CPRA)</h2>
+    <p>당사는 귀하의 개인정보를 수집, 판매, 임대 또는 공유하지 않습니다(CCPA/CPRA에서 정의하는 '판매' 및 '공유' 포함). 따라서 판매 또는 공유 거부 수단을 제공할 필요가 없습니다. 미국 주 개인정보 보호 권리에 대해 문의하거나 권리를 행사하려면 아래 이메일로 연락하세요.</p>
+  </section>
+
+  <section id="s10">
+    <h2><span>10</span>건강 및 복용 면책</h2>
+    <p>이 앱은 알림 도구만 제공하며 의료 조언, 진단, 치료를 제공하지 않습니다; 복용 일정과 용량은 의사의 지시에 따르세요. ADHD 관련 기능은 시간 감각과 집중 보조용이며 의료 조언이나 치료 효과를 보장하지 않습니다. 응급 상황 시 전문 의료인 또는 응급 서비스에 연락하세요.</p>
+  </section>
+
+  <footer>
+    Peal · 개인정보 처리방침 · <a href="privacy.html" lang="zh-CN">简体中文</a> · <a href="privacy-zh-hant.html" lang="zh-Hant">繁體中文</a> · <a href="privacy-en.html" lang="en">English</a> · <a href="privacy-ja.html" lang="ja">日本語</a> · <a href="privacy-ko.html" lang="ko">한국어</a><br>
+    이 페이지의 최신 버전은 이 주소에서 게시된 내용입니다.
+  </footer>
+
+</div>
+</body>
+</html>

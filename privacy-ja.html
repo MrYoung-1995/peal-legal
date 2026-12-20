@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>プライバシーポリシー · Peal</title>
+<meta name="description" content="Peal プライバシーポリシー：データは端末内にのみ保存。アップロードなし、収集なし、アカウントなし、広告なし、統計なし。">
+<style>
+  :root{
+    --bg:#F7F7FB;
+    --card:#FFFFFF;
+    --ink:#1C1C1E;
+    --ink-soft:#4E4E55;
+    --muted:#8A8A93;
+    --accent:#5E6AD2;
+    --accent-soft:#ECEEFC;
+    --line:#E6E6EE;
+  }
+  *{box-sizing:border-box;}
+  html{-webkit-text-size-adjust:100%;}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,-apple-system,BlinkMacSystemFont,"Hiragino Sans","Noto Sans JP","Yu Gothic",sans-serif;
+    font-size:16px;
+    line-height:1.85;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{
+    max-width:760px;
+    margin:0 auto;
+    padding:0 22px 72px;
+  }
+  header{
+    position:relative;
+    padding:56px 0 26px;
+    overflow:hidden;
+  }
+  header::before,
+  header::after{
+    content:"";
+    position:absolute;
+    border-radius:50%;
+    pointer-events:none;
+  }
+  header::before{
+    width:300px;height:300px;
+    right:-110px;top:-120px;
+    background:var(--accent-soft);
+    opacity:.9;
+  }
+  header::after{
+    width:170px;height:170px;
+    right:60px;top:120px;
+    background:#F2E8FF;
+    opacity:.75;
+  }
+  .brand{
+    position:relative;
+    font-size:13px;
+    letter-spacing:.16em;
+    color:var(--muted);
+    margin-bottom:14px;
+  }
+  .topbar{
+    position:relative;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:12px;
+    margin-bottom:14px;
+  }
+  .topbar .brand{margin-bottom:0;}
+  .lang{
+    position:relative;
+    flex:none;
+    font-size:13px;
+    color:var(--accent);
+    text-decoration:none;
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:999px;
+    padding:5px 12px;
+  }
+  .lang:hover{border-color:var(--accent);}
+  h1{
+    position:relative;
+    margin:0 0 10px;
+    font-family:"Hiragino Mincho ProN","Noto Serif JP","Yu Mincho",serif;
+    font-weight:700;
+    font-size:38px;
+    line-height:1.3;
+    letter-spacing:.02em;
+  }
+  h1 em{
+    font-style:normal;
+    color:var(--accent);
+  }
+  .meta{
+    position:relative;
+    color:var(--ink-soft);
+    font-size:14px;
+  }
+  .lead{
+    position:relative;
+    margin:22px 0 0;
+    padding:18px 20px;
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:16px;
+    color:var(--ink-soft);
+    font-size:15px;
+    line-height:1.8;
+  }
+  .lead strong{color:var(--accent);}
+  nav.toc{
+    margin:26px 0 0;
+    padding:18px 20px;
+    background:var(--accent-soft);
+    border-radius:16px;
+  }
+  nav.toc p{
+    margin:0 0 10px;
+    font-size:12px;
+    letter-spacing:.14em;
+    color:var(--accent);
+  }
+  nav.toc ol{
+    margin:0;
+    padding-left:1.2em;
+    font-size:14px;
+    color:var(--ink-soft);
+  }
+  nav.toc li{margin:3px 0;}
+  nav.toc a{color:inherit;text-decoration:none;border-bottom:1px solid transparent;}
+  nav.toc a:hover{border-color:var(--accent);color:var(--accent);}
+  section{
+    margin-top:34px;
+    padding-top:6px;
+  }
+  h2{
+    display:flex;
+    align-items:baseline;
+    gap:10px;
+    margin:0 0 12px;
+    font-family:"Hiragino Mincho ProN","Noto Serif JP","Yu Mincho",serif;
+    font-size:21px;
+    line-height:1.5;
+    letter-spacing:.01em;
+  }
+  h2 span{
+    flex:none;
+    font-family:ui-monospace,SFMono-Regular,Menlo,monospace;
+    font-size:12px;
+    font-weight:600;
+    color:var(--accent);
+    background:var(--accent-soft);
+    border-radius:6px;
+    padding:2px 7px;
+    transform:translateY(-2px);
+  }
+  p{margin:0 0 12px;}
+  ul{margin:0 0 12px;padding-left:1.25em;}
+  li{margin:6px 0;}
+  .card{
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:16px;
+    padding:18px 20px;
+    margin:0 0 14px;
+  }
+  .card p:last-child,.card ul:last-child{margin-bottom:0;}
+  table{
+    width:100%;
+    border-collapse:collapse;
+    font-size:14px;
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:16px;
+    overflow:hidden;
+  }
+  th,td{
+    padding:12px 14px;
+    text-align:left;
+    vertical-align:top;
+    border-bottom:1px solid var(--line);
+  }
+  th{
+    background:var(--accent-soft);
+    color:var(--accent);
+    font-weight:600;
+    font-size:13px;
+    letter-spacing:.04em;
+  }
+  tr:last-child td{border-bottom:none;}
+  .table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;margin-bottom:14px;}
+  .table-scroll table{min-width:520px;}
+  .tag{
+    display:inline-block;
+    font-family:ui-monospace,SFMono-Regular,Menlo,monospace;
+    font-size:12px;
+    color:var(--accent);
+    background:var(--accent-soft);
+    border-radius:5px;
+    padding:1px 6px;
+    word-break:break-all;
+  }
+  .highlight{
+    border-left:3px solid var(--accent);
+    background:var(--card);
+    border-radius:0 14px 14px 0;
+    padding:16px 18px;
+  }
+  a{color:var(--accent);}
+  footer{
+    margin-top:48px;
+    padding-top:22px;
+    border-top:1px solid var(--line);
+    color:var(--muted);
+    font-size:13px;
+    line-height:1.9;
+  }
+  @media (max-width:480px){
+    h1{font-size:30px;}
+    header{padding-top:40px;}
+    body{font-size:15px;}
+  }
+  @media print{
+    body{background:#fff;}
+    header::before,header::after,nav.toc{display:none;}
+    .card,table,.lead{break-inside:avoid;}
+  }
+  .langs{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end;}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div class="topbar">
+      <div class="brand">PEAL · Peal</div>
+      <div class="langs"><a class="lang" href="privacy.html" lang="zh-CN">简体中文</a><a class="lang" href="privacy-zh-hant.html" lang="zh-Hant">繁體中文</a><a class="lang" href="privacy-en.html" lang="en">English</a><a class="lang" href="privacy-ja.html" lang="ja">日本語</a><a class="lang" href="privacy-ko.html" lang="ko">한국어</a></div>
+    </div>
+    <h1>プライバシーポリシー<br><em>データはスマートフォン内だけに残ります</em></h1>
+    <div class="meta">発効日：2026年12月16日 &nbsp;·&nbsp; 対象バージョン：1.0以降</div>
+
+    <div class="lead">
+      <strong>ひとことで言うと：</strong> 本アプリにはアカウントもサーバーも広告も統計もありません。リマインダー、服薬記録、音声内容はすべてこの端末内だけで処理・保存され、開発者が見ることも取得することもできません。
+    </div>
+
+    <nav class="toc">
+      <p>目次</p>
+      <ol>
+        <li><a href="#s1">本ポリシーについて</a></li>
+        <li><a href="#s2">私たちはあなたの情報を収集・アップロードしません</a></li>
+        <li><a href="#s3">権限と用途</a></li>
+        <li><a href="#s4">データの保存と削除</a></li>
+        <li><a href="#s5">第三者サービス</a></li>
+        <li><a href="#s6">児童プライバシー</a></li>
+        <li><a href="#s7">ポリシーの変更</a></li>
+        <li><a href="#s8">お問い合わせ</a></li>
+        <li><a href="#s9">米国州プライバシー権（CCPA/CPRA）</a></li>
+        <li><a href="#s10">健康・服薬に関する免責事項</a></li>
+      </ol>
+    </nav>
+  </header>
+
+  <section id="s1">
+    <h2><span>01</span>本ポリシーについて</h2>
+    <p>本ポリシーはiOSアプリ「Peal」（英語名 Peal、Bundle ID <span class="tag">com.hy2019.peal</span>、iOS 26以降対応）に適用され、開発者が独自に開発・公開しています。</p>
+    <p>本アプリは強リマインダーアラームツールで、システムアラームであなたが設定した重要な予定、服薬、カウントダウンを通知します。ご利用前に本ポリシーをお読みください。使用を続けることで、本ポリシーを理解し同意したものとみなされます。</p>
+  </section>
+
+  <section id="s2">
+    <h2><span>02</span>私たちはあなたの情報を収集・アップロードしません</h2>
+    <div class="card">
+      <p>本アプリにはアカウント制度がなく、登録やログインは不要です；業務サーバーもありません；広告、統計分析、リモート計測も含みません；あなたのデータを当社や第三者に送信しません。</p>
+      <p>アプリ内で作成したすべての内容は端末内にのみ保存されます。対象：</p>
+      <ul>
+        <li>リマインダー内容、日時、繰り返しルール（旧暦を含む）、事前通知、カテゴリ、着信音設定；</li>
+        <li>服薬リマインダーの用量メモ、服用確認時刻、直近7日間の服薬記録；</li>
+        <li>音声リマインダー時に端末内で文字起こししたテキストと、ローカル自然言語解析の結果；</li>
+        <li>カウントダウン、カテゴリ、アクセントカラー、言語などのアプリ設定；</li>
+        <li>買い切りのアンロック状態（StoreKitが端末上で検証・保存）。</li>
+      </ul>
+      <p>本アプリはこれらの内容をどのサーバーにもアップロードせず、第三者に販売・共有・譲渡することもありません。</p>
+    </div>
+  </section>
+
+  <section id="s3">
+    <h2><span>03</span>権限と用途</h2>
+    <p>本アプリが使用するシステム機能は以下の通りで、すべて端末内で処理されます：</p>
+    <div class="table-scroll">
+      <table>
+        <thead>
+          <tr><th>システム機能</th><th>用途</th><th>データの保存先</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>システムアラーム<br><span class="tag">AlarmKit</span></td>
+            <td>設定時刻にシステムアラームを全画面で鳴らし、サイレントと集中モードを貫通してリマインダーを確実に届けます</td>
+            <td>システムが端末内でスケジュールし、ネット接続なし；アプリはリマインダーとシステムアラームの対応関係のみ保存</td>
+          </tr>
+          <tr>
+            <td>マイク<br><span class="tag">NSMicrophoneUsageDescription</span></td>
+            <td>音声リマインダーをタップした時のみ音声を取得し、オンデバイス文字起こしに使用</td>
+            <td>音声は端末内でのリアルタイム認識のみに使用し、録音の保存やアップロードは行いません</td>
+          </tr>
+          <tr>
+            <td>音声認識<br><span class="tag">NSSpeechRecognitionUsageDescription</span></td>
+            <td>話した内容を文字にして、リマインダーの時刻と内容を解析します</td>
+            <td>オンデバイス認識を優先し、文字起こしはリマインダー入力のみに使用、アップロードしません</td>
+          </tr>
+          <tr>
+            <td>ライブアクティビティとウィジェット<br><span class="tag">Live Activities / WidgetKit</span></td>
+            <td>ロック画面、Dynamic Island、ホーム画面に次のアラームと直近のカウントダウンを表示</td>
+            <td>App Group <span class="tag">group.com.hy2019.peal</span> を通じて端末内で必要な情報のみを共有</td>
+          </tr>
+          <tr>
+            <td>アプリ内課金<br><span class="tag">StoreKit</span></td>
+            <td>買い切りで全機能をアンロック</td>
+            <td>支払いとレシートはAppleが処理し、開発者は支払い情報にアクセスしません</td>
+          </tr>
+          <tr>
+            <td>ファイルの書き出しと復元</td>
+            <td>ご自身でJSONバックアップを書き出し・読み込み</td>
+            <td>選択したファイルの場所のみを読み書きし、自動アップロードや同期は行いません</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="highlight">
+      <p>マイクと音声認識の権限は音声入力ボタンをタップした時のみ要求され、システムアラーム権限はリマインダー機能を有効にした時に要求されます。いずれかを拒否しても手動でのリマインダー作成など他の機能に影響せず、いつでもシステム設定でオフにできます。</p>
+    </div>
+  </section>
+
+  <section id="s4">
+    <h2><span>04</span>データの保存と削除</h2>
+    <ul>
+      <li>すべてのデータはアプリサンドボックスのローカルデータベースとApp Group共有コンテナに保存され、クラウドにはアップロードされません；</li>
+      <li>アプリ内でリマインダーや服薬記録を削除、またはデータを消去すると、対応する内容が削除されます；</li>
+      <li>アプリを削除すると、アプリサンドボックスとApp Group内のすべてのデータが削除されます；</li>
+      <li>本アプリはクラウド同期を提供しません。システムのiCloudバックアップやパソコンバックアップを有効にすると、アプリデータがシステムバックアップに含まれる場合があります。そのバックアップはご自身で管理してください；</li>
+      <li>アプリ内のエクスポート機能で定期的にバックアップすることをおすすめします。削除またはデータ消去後は復元できません。</li>
+    </ul>
+  </section>
+
+  <section id="s5">
+    <h2><span>05</span>第三者サービス</h2>
+    <p>本アプリは第三者の広告、統計、クラッシュレポート、クラウドサービスSDKを組み込んでいません。</p>
+    <p>システムアラーム（AlarmKit）、音声認識（Speech）、ライブアクティビティとウィジェット（WidgetKit）、アプリ内課金（StoreKit）はAppleのシステムフレームワークが提供し端末内で動作するもので、本アプリが組み込んだ第三者SDKではありません。App Storeでの購入取引はAppleがそのプライバシーポリシーに基づいて処理します。</p>
+  </section>
+
+  <section id="s6">
+    <h2><span>06</span>児童プライバシー</h2>
+    <p>本アプリは強リマインダーを必要とするユーザー向けで、児童単独での使用を対象としていません。個人情報を積極的に収集せず、データをアップロードしません。</p>
+  </section>
+
+  <section id="s7">
+    <h2><span>07</span>ポリシーの変更</h2>
+    <p>本ポリシーを変更する場合は、本ページを更新し発効日を変更します。データ処理方法に関する重要な変更は、アプリ内または本ページの目立つ場所で通知します。</p>
+  </section>
+
+  <section id="s8">
+    <h2><span>08</span>お問い合わせ</h2>
+    <div class="card">
+      <p>プライバシー、使い方、ご意見についてはお気軽にご連絡ください：</p>
+      <p><a href="mailto:babygrowthsupport@163.com">babygrowthsupport@163.com</a></p>
+    </div>
+  </section>
+
+  <section id="s9">
+    <h2><span>09</span>米国州プライバシー権（CCPA/CPRA）</h2>
+    <p>当社はお客様の個人情報を収集、販売、賃貸、共有しません（CCPA/CPRAで定義される「販売」および「共有」を含む）。そのため、販売・共有のオプトアウト手段は不要です。米国州のプライバシー権に関するご質問や権利行使については、下記メールアドレスまでお問い合わせください。</p>
+  </section>
+
+  <section id="s10">
+    <h2><span>10</span>健康・服薬に関する免責事項</h2>
+    <p>本アプリはリマインダーツールのみを提供し、医療アドバイス、診断、治療は行いません。服薬スケジュールと用量は医師の指示に従ってください。ADHD関連機能は時間感覚と集中の補助のみを目的とし、医療アドバイスや治療効果を保証するものではありません。緊急時は医療従事者または救急サービスに連絡してください。</p>
+  </section>
+
+  <footer>
+    Peal · プライバシーポリシー · <a href="privacy.html" lang="zh-CN">简体中文</a> · <a href="privacy-zh-hant.html" lang="zh-Hant">繁體中文</a> · <a href="privacy-en.html" lang="en">English</a> · <a href="privacy-ja.html" lang="ja">日本語</a> · <a href="privacy-ko.html" lang="ko">한국어</a><br>
+    このページの最新版は、このアドレスで公開されている内容です。
+  </footer>
+
+</div>
+</body>
+</html>
