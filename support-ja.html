@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Help & Support · Peal</title>
+<meta name="description" content="Peal ヘルプとサポート：よくある質問、権限、音声リマインダー、バックアップと復元、購入、お問い合わせ。">
+<style>
+  :root{
+    --bg:#F7F7FB;
+    --card:#FFFFFF;
+    --ink:#1C1C1E;
+    --ink-soft:#4E4E55;
+    --muted:#8A8A93;
+    --accent:#5E6AD2;
+    --accent-soft:#ECEEFC;
+    --line:#E6E6EE;
+  }
+  *{box-sizing:border-box;}
+  html{-webkit-text-size-adjust:100%;}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    font-size:16px;
+    line-height:1.85;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{
+    max-width:760px;
+    margin:0 auto;
+    padding:0 22px 72px;
+  }
+  header{
+    position:relative;
+    padding:56px 0 26px;
+    overflow:hidden;
+  }
+  header::before,
+  header::after{
+    content:"";
+    position:absolute;
+    border-radius:50%;
+    pointer-events:none;
+  }
+  header::before{
+    width:300px;height:300px;
+    right:-110px;top:-120px;
+    background:var(--accent-soft);
+    opacity:.9;
+  }
+  header::after{
+    width:170px;height:170px;
+    right:60px;top:120px;
+    background:#F2E8FF;
+    opacity:.75;
+  }
+  .brand{
+    position:relative;
+    font-size:13px;
+    letter-spacing:.16em;
+    color:var(--muted);
+    margin-bottom:14px;
+  }
+  .topbar{
+    position:relative;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:12px;
+    margin-bottom:14px;
+  }
+  .topbar .brand{margin-bottom:0;}
+  .lang{
+    position:relative;
+    flex:none;
+    font-size:13px;
+    color:var(--accent);
+    text-decoration:none;
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:999px;
+    padding:5px 12px;
+  }
+  .lang:hover{border-color:var(--accent);}
+  h1{
+    position:relative;
+    margin:0 0 10px;
+    font-family:"Songti SC","Noto Serif SC",STSong,serif;
+    font-weight:700;
+    font-size:38px;
+    line-height:1.3;
+    letter-spacing:.02em;
+  }
+  h1 em{
+    font-style:normal;
+    color:var(--accent);
+  }
+  .meta{
+    position:relative;
+    color:var(--ink-soft);
+    font-size:14px;
+  }
+  .lead{
+    position:relative;
+    margin:22px 0 0;
+    padding:18px 20px;
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:16px;
+    color:var(--ink-soft);
+    font-size:15px;
+    line-height:1.8;
+  }
+  .lead strong{color:var(--accent);}
+  nav.toc{
+    margin:26px 0 0;
+    padding:18px 20px;
+    background:var(--accent-soft);
+    border-radius:16px;
+  }
+  nav.toc p{
+    margin:0 0 10px;
+    font-size:12px;
+    letter-spacing:.14em;
+    color:var(--accent);
+  }
+  nav.toc ol{
+    margin:0;
+    padding-left:1.2em;
+    font-size:14px;
+    color:var(--ink-soft);
+  }
+  nav.toc li{margin:3px 0;}
+  nav.toc a{color:inherit;text-decoration:none;border-bottom:1px solid transparent;}
+  nav.toc a:hover{border-color:var(--accent);color:var(--accent);}
+  section{
+    margin-top:34px;
+    padding-top:6px;
+  }
+  h2{
+    display:flex;
+    align-items:baseline;
+    gap:10px;
+    margin:0 0 12px;
+    font-family:"Songti SC","Noto Serif SC",STSong,serif;
+    font-size:21px;
+    line-height:1.5;
+    letter-spacing:.01em;
+  }
+  h2 span{
+    flex:none;
+    font-family:ui-monospace,SFMono-Regular,Menlo,monospace;
+    font-size:12px;
+    font-weight:600;
+    color:var(--accent);
+    background:var(--accent-soft);
+    border-radius:6px;
+    padding:2px 7px;
+    transform:translateY(-2px);
+  }
+  p{margin:0 0 12px;}
+  ul{margin:0 0 12px;padding-left:1.25em;}
+  li{margin:6px 0;}
+  .card{
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:16px;
+    padding:18px 20px;
+    margin:0 0 14px;
+  }
+  .card p:last-child,.card ul:last-child{margin-bottom:0;}
+  table{
+    width:100%;
+    border-collapse:collapse;
+    font-size:14px;
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:16px;
+    overflow:hidden;
+  }
+  th,td{
+    padding:12px 14px;
+    text-align:left;
+    vertical-align:top;
+    border-bottom:1px solid var(--line);
+  }
+  th{
+    background:var(--accent-soft);
+    color:var(--accent);
+    font-weight:600;
+    font-size:13px;
+    letter-spacing:.04em;
+  }
+  tr:last-child td{border-bottom:none;}
+  .table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;margin-bottom:14px;}
+  .table-scroll table{min-width:520px;}
+  .tag{
+    display:inline-block;
+    font-family:ui-monospace,SFMono-Regular,Menlo,monospace;
+    font-size:12px;
+    color:var(--accent);
+    background:var(--accent-soft);
+    border-radius:5px;
+    padding:1px 6px;
+    word-break:break-all;
+  }
+  .highlight{
+    border-left:3px solid var(--accent);
+    background:var(--card);
+    border-radius:0 14px 14px 0;
+    padding:16px 18px;
+  }
+  a{color:var(--accent);}
+  footer{
+    margin-top:48px;
+    padding-top:22px;
+    border-top:1px solid var(--line);
+    color:var(--muted);
+    font-size:13px;
+    line-height:1.9;
+  }
+  @media (max-width:480px){
+    h1{font-size:30px;}
+    header{padding-top:40px;}
+    body{font-size:15px;}
+  }
+  @media print{
+    body{background:#fff;}
+    header::before,header::after,nav.toc{display:none;}
+    .card,table,.lead{break-inside:avoid;}
+  }
+  .langs{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end;}
+  q{quotes:"“" "”";}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div class="topbar">
+      <div class="brand">PEAL · Peal</div>
+      <div class="langs"><a class="lang" href="support.html" lang="zh-CN">简体中文</a><a class="lang" href="support-zh-hant.html" lang="zh-Hant">繁體中文</a><a class="lang" href="support-en.html" lang="en">English</a><a class="lang" href="support-ja.html" lang="ja">日本語</a><a class="lang" href="support-ko.html" lang="ko">한국어</a></div>
+    </div>
+    <h1>ヘルプとサポート<br><em>困ったときはまずここから</em></h1>
+    <div class="meta">Peal 1.0 以降に対応</div>
+
+    <div class="lead">
+      <strong>お困りですか？</strong>よくある質問と対処手順をまとめました。解決しない場合は <a href="mailto:babygrowthsupport@163.com">babygrowthsupport@163.com</a> までメールしてください。通常 1〜2 営業日以内に返信します。
+    </div>
+
+    <nav class="toc">
+      <p>目次</p>
+      <ol>
+        <li><a href="#s1">お問い合わせ</a></li>
+        <li><a href="#s2">よくある質問</a></li>
+        <li><a href="#s3">権限とシステム設定</a></li>
+        <li><a href="#s4">音声リマインダー</a></li>
+        <li><a href="#s5">バックアップと復元</a></li>
+        <li><a href="#s6">購入と購入の復元</a></li>
+        <li><a href="#s7">免責事項</a></li>
+      </ol>
+    </nav>
+  </header>
+
+  <section id="s1">
+    <h2><span>01</span>お問い合わせ</h2>
+    <div class="card">
+      <p>ご利用、購入、プライバシーに関するご質問や機能のご要望は、以下までお気軽にご連絡ください：</p>
+      <p><a href="mailto:babygrowthsupport@163.com">babygrowthsupport@163.com</a></p>
+      <p>より迅速に対応するため、メールには iPhone の機種、iOS のバージョン、アプリのバージョン、問題が発生した手順、および（任意で）スクリーンショットを記載してください。認証コードや支払いパスワードなどの機密情報はメールで送らないでください。</p>
+    </div>
+  </section>
+  <section id="s2">
+    <h2><span>02</span>よくある質問</h2>
+    <div class="card">
+      <p><strong>アラームが鳴らないときは？</strong></p>
+      <ul>
+        <li>アプリの「設定 → アラーム権限」を開き、「許可済み」になっているか確認してください。許可されていない場合は「有効にする」をタップし、システムの確認を許可してください。</li>
+        <li>リマインダーの時刻、日付、繰り返しルールが正しいか、ホーム画面にリマインダーが表示されているか確認してください。</li>
+        <li>iOS の「設定 → Peal → アラーム」で権限がオフになっていないか確認してください。</li>
+        <li>本アプリはシステムアラーム（AlarmKit）を使用するため、サイレントモードや集中モードでも鳴ります。ただし、システムのメディア／アラーム音量が最小になっていないか確認してください。</li>
+        <li>アプリを削除すると登録済みのシステムアラームも削除されます。再インストール後はリマインダーを再作成してください。</li>
+      </ul>
+    </div>
+    <div class="card">
+      <p><strong>リマインダーの編集・削除方法は？</strong></p>
+      <p>ホーム画面またはリマインダー一覧から該当するリマインダーを開くと、時刻、繰り返し、事前通知、カテゴリ、着信音を編集できます。リマインダーを削除すると、対応するシステムアラームもキャンセルされます。</p>
+    </div>
+    <div class="card">
+      <p><strong>対応している日付と繰り返しは？</strong></p>
+      <p>新暦と旧暦の日付、毎日・平日・毎週・毎月・毎年、10分前・30分前・1時間前・1日前などの事前通知に対応しています。タイマー型リマインダーは 5〜240 分で設定できます。</p>
+    </div>
+    <div class="card">
+      <p><strong>ウィジェットやライブアクティビティが表示されない？</strong></p>
+      <p>まずアプリの「設定」でライブアクティビティがオンになっていること、システムの通知が許可されていることを確認してください。ロック画面、Dynamic Island、ホーム画面ウィジェットには次のリマインダーと近いタイマーが表示されます。更新のタイミングはシステムが決めるため、少し遅れることがあります。</p>
+    </div>
+    <div class="card">
+      <p><strong>アカウントやネット接続は必要ですか？</strong></p>
+      <p>いいえ。アカウント、サーバー、広告、分析はありません。リマインダーと服薬記録は端末内にのみ保存されます。詳しくは<a href="privacy-ja.html">プライバシーポリシー</a>をご覧ください。</p>
+    </div>
+  </section>
+  <section id="s3">
+    <h2><span>03</span>権限とシステム設定</h2>
+    <div class="card">
+      <ul>
+        <li><strong>アラーム権限（AlarmKit）</strong>：設定した時刻にシステムアラームとして全画面で鳴り、サイレントモードと集中モードを突破します；</li>
+        <li><strong>マイクと音声認識</strong>：音声入力をタップしたときのみ要求され、端末内で音声をテキストに変換します；</li>
+        <li>いずれかの権限を拒否しても、手動でのリマインダー作成、タイマー、服薬記録などの機能には影響しません；</li>
+        <li>権限を再度有効にする、またはオフにするには、iPhone の「設定 → Peal」に移動してください。</li>
+      </ul>
+    </div>
+  </section>
+  <section id="s4">
+    <h2><span>04</span>音声リマインダー</h2>
+    <div class="card">
+      <p>音声リマインダーは、簡体字中国語、繁体字中国語、広東語（簡体字）、広東語（繁体字）、English、日本語、한국어 に対応しています。まずアプリの「設定 → アプリの言語」で話す言語を選び、音声パネルを開いて話すか、例文をタップしてください。</p>
+      <ul>
+        <li>音声認識は端末内での処理を優先し、書き起こしたテキストはリマインダーの入力欄に使うだけで、アップロードされることはありません；</li>
+        <li>日本語では「15分後にコンロを消すよう通知して」「毎日朝8時半に薬を飲むよう通知して」のように話せます；</li>
+        <li>英語では “Remind me to turn off the stove in 15 minutes” や “Take medicine at 8:30 every morning” のように話せます；</li>
+        <li>1.1 以降では、1 文で複数の予定を話すと最大 4 件のリマインダーに分割し、確認後に一括でシステムアラームに設定できます；</li>
+        <li>広東語の認識は、システムに対応する言語パックが提供されているかどうかによります。認識できない、または反応しない場合は、iOS の「設定 → アクセシビリティ → 音声 → 音声入力言語」を確認するか、キーボードで入力してください。</li>
+      </ul>
+    </div>
+  </section>
+  <section id="s5">
+    <h2><span>05</span>バックアップと復元</h2>
+    <div class="card">
+      <ul>
+        <li><strong>エクスポート</strong>：アプリの「設定 → JSON バックアップを書き出す（服薬記録を含む）」から、保存先（例：ファイル）を選択できます；</li>
+        <li><strong>復元</strong>：アプリの「設定 → JSON バックアップから復元」から、以前書き出したファイルを選択してください；</li>
+        <li>クラウド同期はありません。アプリを削除したりデータを消去したりすると端末内の内容は削除されます。機種変更、再インストール、データ消去の前にバックアップを書き出してください；</li>
+        <li>バックアップファイルはご自身で保管してください。アプリがアップロードや同期を行うことはありません。</li>
+      </ul>
+    </div>
+  </section>
+  <section id="s6">
+    <h2><span>06</span>購入と購入の復元</h2>
+    <div class="card">
+      <ul>
+        <li>Pro は買い切りのみで、サブスクリプションや自動更新はありません；</li>
+        <li>機種変更や再インストール後は、同じ Apple ID で「設定 → 購入を復元」から購入を復元できます；</li>
+        <li>支払い、返金、請求は Apple が処理します。返金をご希望の場合は Apple の公式窓口をご利用ください；</li>
+        <li>購入の復元に失敗する場合は、購入時と同じ Apple ID でサインインしているか、ネットワーク接続を確認して再度お試しください。解決しない場合はメールでご連絡ください。</li>
+      </ul>
+    </div>
+  </section>
+  <section id="s7">
+    <h2><span>07</span>免責事項</h2>
+    <div class="highlight">
+      <p>本アプリはリマインダーツールのみを提供し、医療上のアドバイス、診断、治療を提供するものではありません。服薬のスケジュールや用量は医師の指示に従ってください。ADHD 関連の機能は時間の把握と集中を助けるためのものであり、医療上のアドバイスや治療効果を保証するものではありません。緊急時はただちに医療機関や救急サービスに連絡してください。</p>
+    </div>
+  </section>
+
+  <footer>
+    Peal · ヘルプとサポート · <a href="privacy-ja.html">プライバシーポリシー</a> · <a href="support.html" lang="zh-CN">简体中文</a> · <a href="support-zh-hant.html" lang="zh-Hant">繁體中文</a> · <a href="support-en.html" lang="en">English</a> · <a href="support-ja.html" lang="ja">日本語</a> · <a href="support-ko.html" lang="ko">한국어</a><br>
+    このページの最新版は、このアドレスで公開されている内容です。
+  </footer>
+
+</div>
+</body>
+</html>
